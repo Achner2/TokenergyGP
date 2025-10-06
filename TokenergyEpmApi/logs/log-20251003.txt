@@ -1,0 +1,956 @@
+[2025-10-03 08:38:32 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 08:38:32 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 08:38:33 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 08:38:33 INF] Conectado 190.1.0.13:5100 en 11ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:12943)
+[2025-10-03 08:38:33 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 08:38:47 WRN] Failed to determine the https port for redirect.
+[2025-10-03 08:38:48 INF] Recibido medidor: 14455994948
+[2025-10-03 08:38:49 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 08:38:49 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 08:38:49 INF] Parámetros obtenidos: sClase: 1 | sSubClase: 2 | sSerial: 14455994948 | Valor Recarga: 5000 | SGC: 600480 | sReg: 3 | sEA: 7 | sTransferAmount: 500 | sTid: 6182498 | sTI: 1 | sTCT: 2 | HSM: 89054218 | Host: 181.205.174.162:5104
+[2025-10-03 09:31:15 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 09:31:15 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 09:31:15 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 09:31:15 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:7494)
+[2025-10-03 09:31:15 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 09:31:27 WRN] Failed to determine the https port for redirect.
+[2025-10-03 09:31:27 INF] Recibido medidor: 14455994948
+[2025-10-03 09:31:28 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 09:31:28 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 09:33:42 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 09:33:42 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 09:33:42 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 09:33:42 INF] Conectado 190.1.0.13:5100 en 96ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:20649)
+[2025-10-03 09:33:42 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 09:33:53 WRN] Failed to determine the https port for redirect.
+[2025-10-03 09:33:53 INF] Recibido medidor: 14455994948
+[2025-10-03 09:33:53 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 09:33:53 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 09:33:53 INF] Parámetros obtenidos: sClase: 1 | sSubClase: 2 | sSerial: 14455994948 | Valor Recarga: 5000 | SGC: 600480 | sReg: 3 | sEA: 7 | sTransferAmount: 500 | sTid: 6182553 | sTI: 1 | sTCT: 2 | HSM: 89054218 | Host: 181.205.174.162:5104
+[2025-10-03 09:42:49 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 09:42:49 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 09:42:49 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 09:42:49 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:37159)
+[2025-10-03 09:42:49 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 09:43:05 WRN] Failed to determine the https port for redirect.
+[2025-10-03 09:43:05 INF] Recibido medidor: 14455994948
+[2025-10-03 09:43:05 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 09:43:06 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 09:43:06 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 09:43:06 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 09:43:06 INF] Parámetros obtenidos: sClase: 1 | sSubClase: 2 | sSerial: 14455994948 | sMeterPan: 600727144559949487 | Valor Recarga: 5000 | SGC: 600480 | sReg: 3 | sEA: 7 | sTransferAmount: 500 | sTid: 6182563 | sError: OK | sTI: 1 | sTCT: 2 | HSM: 89054218 | Host: 181.205.174.162:5104
+[2025-10-03 10:24:23 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 10:24:23 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 10:24:23 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 10:24:23 INF] Conectado 190.1.0.13:5100 en 17ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:32465)
+[2025-10-03 10:24:23 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 10:24:46 WRN] Failed to determine the https port for redirect.
+[2025-10-03 10:24:46 INF] Recibido medidor: 14455994948
+[2025-10-03 10:24:47 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 10:24:48 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 10:24:48 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 10:24:48 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 10:24:48 INF] Parámetros obtenidos: sClase: 1 | sSubClase: 2 | sSerial: 14455994948 | sMeterPan: 600727144559949487 | Valor Recarga: 5000 | SGC: 600480 | sReg: 3 | sEA: 7 | sTransferAmount: 500 | sTid: 6182604 | sError: OK | sTI: 1 | sTCT: 2 | HSM: 89054218 | Host: 181.205.174.162:5104
+[2025-10-03 10:30:02 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 10:30:02 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 10:30:02 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 10:30:02 INF] Conectado 190.1.0.13:5100 en 13ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:30078)
+[2025-10-03 10:30:02 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 10:30:12 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 10:30:12 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 10:30:12 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 10:30:12 INF] Conectado 190.1.0.13:5100 en 4ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:30088)
+[2025-10-03 10:30:12 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 10:30:30 WRN] Failed to determine the https port for redirect.
+[2025-10-03 10:30:30 INF] Recibido medidor: 14455994948
+[2025-10-03 10:30:30 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 10:30:30 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 10:30:30 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 10:30:30 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 10:30:30 ERR] Error inesperado: Value cannot be null. (Parameter 'logger')
+System.ArgumentNullException: Value cannot be null. (Parameter 'logger')
+   at System.ThrowHelper.Throw(String paramName)
+   at System.ThrowHelper.ThrowIfNull(Object argument, String paramName)
+   at Microsoft.Extensions.Logging.LoggerExtensions.Log(ILogger logger, LogLevel logLevel, EventId eventId, Exception exception, String message, Object[] args)
+   at Microsoft.Extensions.Logging.LoggerExtensions.Log(ILogger logger, LogLevel logLevel, String message, Object[] args)
+   at Microsoft.Extensions.Logging.LoggerExtensions.LogInformation(ILogger logger, String message, Object[] args)
+   at TokenergyEpmApi.Utils.STS6.MeterPanVerSts(String sSerial, String& sError) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\STS6.cs:line 331
+   at TokenergyEpmApi.Utils.STS6.TKE_Clase(String sClase, String sSubClase, String sReg, String sSerial, String sTI, String sEA, String sTCT, String sTransferAmount, String sTid, String& sMeterPan, String& sMensajeOut, String& sError) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\STS6.cs:line 39
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 120
+[2025-10-03 10:35:58 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 10:35:59 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 10:35:59 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 10:35:59 INF] Conectado 190.1.0.13:5100 en 36ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:1927)
+[2025-10-03 10:35:59 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 10:36:32 WRN] Failed to determine the https port for redirect.
+[2025-10-03 10:36:32 INF] Recibido medidor: 14455994948
+[2025-10-03 10:36:33 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 10:36:33 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 10:36:33 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 10:36:33 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 10:36:33 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 10:36:33 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182616
+[2025-10-03 10:36:33 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 10:36:33 INF] NumOrig:6182616 NumHex: H5E56D8~
+[2025-10-03 10:36:33 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E56D8~74B4
+[2025-10-03 10:36:33 INF] Parámetros obtenidos: sClase: 1 | sSubClase: 2 | sSerial: 14455994948 | sMeterPan: 600727144559949487 | Valor Recarga: 5000 | SGC: 600480 | sReg: 3 | sEA: 7 | sTransferAmount: 500 | sTid: 6182616 | sError: OK | sTI: 1 | sTCT: 2 | sMensajeOut: SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E56D8~74B4 | HSM: 89054218 | Host: 181.205.174.162:5104
+[2025-10-03 10:37:30 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 10:37:31 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 10:37:31 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 10:37:31 INF] Conectado 190.1.0.13:5100 en 22ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:40534)
+[2025-10-03 10:37:31 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 10:37:48 WRN] Failed to determine the https port for redirect.
+[2025-10-03 10:37:48 INF] Recibido medidor: 14455994948
+[2025-10-03 10:37:50 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 10:37:50 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 10:37:50 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 10:37:50 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 10:37:57 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 10:37:58 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182617
+[2025-10-03 10:38:07 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 10:38:08 INF] NumOrig:6182617 NumHex: H5E56D9~
+[2025-10-03 10:38:09 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E56D9~E4B5
+[2025-10-03 10:38:26 INF] Parámetros obtenidos: sClase: 1 | sSubClase: 2 | sSerial: 14455994948 | sMeterPan: 600727144559949487 | Valor Recarga: 5000 | SGC: 600480 | sReg: 3 | sEA: 7 | sTransferAmount: 500 | sTid: 6182617 | sError: OK | sTI: 1 | sTCT: 2 | sMensajeOut: SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E56D9~E4B5 | HSM: 89054218 | Host: 181.205.174.162:5104
+[2025-10-03 10:43:42 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 10:43:42 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 10:43:42 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 10:43:42 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:10368)
+[2025-10-03 10:43:42 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 10:43:55 WRN] Failed to determine the https port for redirect.
+[2025-10-03 10:43:55 INF] Recibido medidor: 14455994948
+[2025-10-03 10:43:55 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 10:43:55 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 10:43:55 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 10:43:55 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 10:43:55 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 10:43:55 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182623
+[2025-10-03 10:43:55 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 10:43:55 INF] NumOrig:6182623 NumHex: H5E56DF~
+[2025-10-03 10:43:55 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E56DF~D495
+[2025-10-03 10:43:55 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E56DF~D495 ] 
+[2025-10-03 10:43:55 INF] Parámetros obtenidos: sClase: 1 | sSubClase: 2 | sSerial: 14455994948 | sMeterPan: 600727144559949487 | Valor Recarga: 5000 | SGC: 600480 | sReg: 3 | sEA: 7 | sTransferAmount: 500 | sTid: 6182623 | sError: OK | sTI: 1 | sTCT: 2 | sMensajeOut: SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E56DF~D495 | HSM: 89054218 | Host: 181.205.174.162:5104
+[2025-10-03 11:18:02 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 11:18:02 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 11:18:02 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 11:18:02 INF] Conectado 190.1.0.13:5100 en 4ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:49876)
+[2025-10-03 11:18:02 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 11:18:19 WRN] Failed to determine the https port for redirect.
+[2025-10-03 11:18:19 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: No service for type 'TokenergyEpmApi.Services.Abstractions.IHsmRepository' has been registered.
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__2(IServiceProvider provider) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Program.cs:line 79
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitFactory(FactoryCallSite factoryCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.RuntimeServiceProviderEngine.<>c__DisplayClass4_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.GetService(IServiceProvider sp, Type type, Type requiredBy, Boolean hasDefaultValue, Object key)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ReflectionFactoryServiceOnlyFixed(ConstructorInvoker invoker, FactoryParameterContext[] parameters, Type declaringType, IServiceProvider serviceProvider)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.<>c__DisplayClass17_1.<CreateFactoryReflection>b__4(IServiceProvider serviceProvider, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-10-03 11:18:49 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 11:18:49 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 11:18:49 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 11:18:49 INF] Conectado 190.1.0.13:5100 en 168ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:3004)
+[2025-10-03 11:18:49 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 11:19:06 WRN] Failed to determine the https port for redirect.
+[2025-10-03 11:19:06 INF] Recibido medidor: 14455994948
+[2025-10-03 11:19:07 ERR] Error al obtener SGC para Serial 14455994948: Invalid object name 'TuTabla'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'TuTabla'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at TokenergyEpmApi.Services.Domain.TokenService.ObtenerSgcDesdeBaseAsync(String serial, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 229
+ClientConnectionId:496cea13-e070-4a24-8a94-f7aca3b78623
+Error Number:208,State:1,Class:16
+[2025-10-03 11:19:07 ERR] No se pudo determinar el SGC para Serial: 14455994948
+[2025-10-03 11:19:19 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 11:19:19 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 11:19:19 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 11:19:19 INF] Conectado 190.1.0.13:5100 en 239ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:9478)
+[2025-10-03 11:19:19 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 11:19:41 WRN] Failed to determine the https port for redirect.
+[2025-10-03 11:19:41 INF] Recibido medidor: 14455994948
+[2025-10-03 11:19:41 ERR] Error al obtener SGC para Serial 14455994948: Invalid object name 'TuTabla'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'TuTabla'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at TokenergyEpmApi.Services.Domain.TokenService.ObtenerSgcDesdeBaseAsync(String serial, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 229
+ClientConnectionId:ec7cc369-32d6-4201-b5cd-cb8446740839
+Error Number:208,State:1,Class:16
+[2025-10-03 11:19:41 ERR] No se pudo determinar el SGC para Serial: 14455994948
+[2025-10-03 11:22:15 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 11:22:15 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 11:22:15 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 11:22:15 INF] Conectado 190.1.0.13:5100 en 5ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:47110)
+[2025-10-03 11:22:15 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 11:22:33 WRN] Failed to determine the https port for redirect.
+[2025-10-03 11:22:33 INF] Recibido medidor: 14455994948
+[2025-10-03 11:22:34 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 11:22:34 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 11:22:34 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 11:22:34 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 11:22:34 ERR] Error al obtener HSM por Id 8: Unable to cast object of type 'System.String' to type 'System.Int32'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Int32'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Int32()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetInt32(Int32 i)
+   at TokenergyEpmApi.Models.Repository.TokenergyEpmApi.Repositories.HsmRepository.GetByIdAsync(Int32 idHsm, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Models\Repository\HsmRepository.cs:line 39
+[2025-10-03 11:22:34 ERR] Error inesperado: Unable to cast object of type 'System.String' to type 'System.Int32'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Int32'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Int32()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetInt32(Int32 i)
+   at TokenergyEpmApi.Models.Repository.TokenergyEpmApi.Repositories.HsmRepository.GetByIdAsync(Int32 idHsm, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Models\Repository\HsmRepository.cs:line 39
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 92
+[2025-10-03 11:24:03 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 11:24:03 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 11:24:03 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 11:24:03 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:38655)
+[2025-10-03 11:24:03 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 11:24:13 WRN] Failed to determine the https port for redirect.
+[2025-10-03 11:24:13 INF] Recibido medidor: 14455994948
+[2025-10-03 11:24:14 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 11:24:14 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 11:24:14 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 11:24:14 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 11:24:14 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 11:24:14 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182664
+[2025-10-03 11:24:14 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 11:24:14 INF] NumOrig:6182664 NumHex: H5E5708~
+[2025-10-03 11:24:14 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E5708~92F5
+[2025-10-03 11:24:14 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E5708~92F5 ] 
+[2025-10-03 11:24:14 INF] Parámetros obtenidos: sClase: 1 | sSubClase: 2 | sSerial: 14455994948 | sMeterPan: 600727144559949487 | Valor Recarga: 5000 | SGC: 600480 | sReg: 3 | sEA: 7 | sTransferAmount: 500 | sTid: 6182664 | sError: OK | sTI: 1 | sTCT: 2 | sMensajeOut: SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E5708~92F5 | HSM: 89054218 | Host: 181.205.174.162:5104
+[2025-10-03 11:30:43 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 11:30:43 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 11:30:43 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 11:30:43 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:9284)
+[2025-10-03 11:30:43 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 11:31:06 WRN] Failed to determine the https port for redirect.
+[2025-10-03 11:31:06 INF] Recibido medidor: 14455994948
+[2025-10-03 11:31:08 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 11:31:08 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 11:31:08 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 11:31:08 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 11:31:08 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 11:31:08 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182671
+[2025-10-03 11:31:08 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 11:31:08 INF] NumOrig:6182671 NumHex: H5E570F~
+[2025-10-03 11:31:08 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E570F~32D4
+[2025-10-03 11:31:08 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E570F~32D4 ] 
+[2025-10-03 11:31:08 INF] Parámetros obtenidos: sClase: 1 | sSubClase: 2 | sSerial: 14455994948 | sMeterPan: 600727144559949487 | Valor Recarga: 5000 | SGC: 600480 | sReg: 3 | sEA: 7 | sTransferAmount: 500 | sTid: 6182671 | sError: OK | sTI: 1 | sTCT: 2 | sMensajeOut: SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E570F~32D4 | HSM: 89054218 | Host: 181.205.174.162:5104
+[2025-10-03 11:32:02 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 11:32:02 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 11:32:02 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 11:32:02 INF] Conectado 190.1.0.13:5100 en 5ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:60892)
+[2025-10-03 11:32:02 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 11:32:15 WRN] Failed to determine the https port for redirect.
+[2025-10-03 11:32:15 INF] Recibido medidor: 14455994948
+[2025-10-03 11:32:15 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 11:32:15 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 11:32:15 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 11:32:15 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 11:32:15 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 11:32:15 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182672
+[2025-10-03 11:32:15 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 11:32:15 INF] NumOrig:6182672 NumHex: H5E5710~
+[2025-10-03 11:32:15 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E5710~92A3
+[2025-10-03 11:32:15 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E5710~92A3 ] 
+[2025-10-03 11:32:15 INF] Parámetros obtenidos: sClase: 1 | sSubClase: 2 | sSerial: 14455994948 | sMeterPan: 600727144559949487 | Valor Recarga: 5000 | SGC: 600480 | sReg: 3 | sEA: 7 | sTransferAmount: 500 | sTid: 6182672 | sError: OK | sTI: 1 | sTCT: 2 | sMensajeOut: SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E5710~92A3 | HSM: 89054218 | Host: 181.205.174.162:5104
+[2025-10-03 11:33:42 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 11:33:42 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 11:33:42 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 11:33:42 INF] Conectado 190.1.0.13:5100 en 4ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:40388)
+[2025-10-03 11:33:42 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 11:44:17 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 11:44:17 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 11:44:17 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 11:44:17 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:41892)
+[2025-10-03 11:44:17 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 11:44:36 WRN] Failed to determine the https port for redirect.
+[2025-10-03 11:44:36 INF] Recibido medidor: 14455994948
+[2025-10-03 11:44:37 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 11:44:38 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 11:44:38 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 11:44:38 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 11:44:38 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 11:44:38 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182684
+[2025-10-03 11:44:38 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 11:44:38 INF] NumOrig:6182684 NumHex: H5E571C~
+[2025-10-03 11:44:38 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E571C~A286
+[2025-10-03 11:44:38 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E571C~A286 ] 
+[2025-10-03 14:05:37 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 14:05:37 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:05:37 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:05:37 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:30034)
+[2025-10-03 14:05:37 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 14:05:56 WRN] Failed to determine the https port for redirect.
+[2025-10-03 14:05:57 INF] Recibido medidor: 14455994948
+[2025-10-03 14:05:57 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 14:05:57 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 14:05:57 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 14:05:57 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 14:05:57 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 14:05:57 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182825
+[2025-10-03 14:05:57 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 14:05:58 INF] NumOrig:6182825 NumHex: H5E57A9~
+[2025-10-03 14:05:58 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57A9~19A4
+[2025-10-03 14:05:58 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57A9~19A4 ] 
+[2025-10-03 14:05:58 INF] Enviando MensajeOutIp al HSM 89054218 en 181.205.174.162:5104
+[2025-10-03 14:06:08 ERR] Error en comunicación con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+[2025-10-03 14:06:08 ERR] Error al enviar mensaje al HSM: Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 204
+[2025-10-03 14:23:06 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 14:23:06 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:23:06 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:23:06 INF] Conectado 190.1.0.13:5100 en 16ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:56487)
+[2025-10-03 14:23:06 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 14:23:25 WRN] Failed to determine the https port for redirect.
+[2025-10-03 14:23:25 INF] Recibido medidor: 14455994948
+[2025-10-03 14:23:26 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 14:23:26 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 14:23:26 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 14:23:26 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 14:23:26 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 14:23:26 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182843
+[2025-10-03 14:23:26 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 14:23:26 INF] NumOrig:6182843 NumHex: H5E57BB~
+[2025-10-03 14:23:26 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57BB~E976
+[2025-10-03 14:23:26 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57BB~E976 ] 
+[2025-10-03 14:23:26 INF] Enviando MensajeOutIp al HSM 89054218 en 181.205.174.162:5104
+[2025-10-03 14:23:36 ERR] Error en comunicación con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+[2025-10-03 14:23:36 ERR] Error al enviar mensaje al HSM: Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 228
+[2025-10-03 14:25:14 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 14:25:14 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:25:14 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:25:14 INF] Conectado 190.1.0.13:5100 en 25ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:9370)
+[2025-10-03 14:25:14 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 14:25:21 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 14:25:21 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:25:21 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:25:21 INF] Conectado 190.1.0.13:5100 en 14ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:9378)
+[2025-10-03 14:25:21 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 14:25:35 WRN] Failed to determine the https port for redirect.
+[2025-10-03 14:25:36 INF] Recibido medidor: 14455994948
+[2025-10-03 14:25:36 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 14:25:36 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 14:25:36 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 14:25:36 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 14:25:36 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 14:25:36 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182845
+[2025-10-03 14:25:36 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 14:25:36 INF] NumOrig:6182845 NumHex: H5E57BD~
+[2025-10-03 14:25:36 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57BD~4975
+[2025-10-03 14:25:36 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57BD~4975 ] 
+[2025-10-03 14:25:36 INF] Enviando MensajeOutIp al HSM 89054218 en 181.205.174.162:5104
+[2025-10-03 14:25:46 ERR] Error en comunicación con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+[2025-10-03 14:25:46 ERR] Error al enviar mensaje al HSM: Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 218
+[2025-10-03 14:30:25 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 14:30:26 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:30:26 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:30:26 INF] Conectado 190.1.0.13:5100 en 49ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:34474)
+[2025-10-03 14:30:26 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 14:30:43 WRN] Failed to determine the https port for redirect.
+[2025-10-03 14:30:43 INF] Recibido medidor: 14455994948
+[2025-10-03 14:30:43 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 24, Disponibles: 31)
+[2025-10-03 14:30:43 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 14:30:43 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 14:30:43 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 14:30:43 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 14:30:43 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182850
+[2025-10-03 14:30:43 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 14:30:44 INF] NumOrig:6182850 NumHex: H5E57C2~
+[2025-10-03 14:30:44 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57C2~E902
+[2025-10-03 14:30:44 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57C2~E902 ] 
+[2025-10-03 14:30:44 INF] Enviando MensajeOutIp al HSM 89054218 en 181.205.174.162:5104
+[2025-10-03 14:30:54 ERR] Error en comunicación con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+[2025-10-03 14:30:54 ERR] Error al enviar mensaje al HSM: Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 228
+[2025-10-03 14:33:29 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 14:33:29 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:33:29 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:33:29 INF] Conectado 190.1.0.13:5100 en 10ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:42444)
+[2025-10-03 14:33:29 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 14:34:04 WRN] Failed to determine the https port for redirect.
+[2025-10-03 14:34:04 INF] Recibido medidor: 14455994948
+[2025-10-03 14:34:04 WRN] No hay HSMs activas en Redis.
+[2025-10-03 14:34:04 ERR] No se pudo seleccionar un HSM para SGC: 600480
+[2025-10-03 14:38:11 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 14:38:11 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:38:11 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:38:11 INF] Conectado 190.1.0.13:5100 en 25ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:35988)
+[2025-10-03 14:38:11 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 14:40:07 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 14:40:07 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:40:07 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:40:07 INF] Conectado 190.1.0.13:5100 en 14ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:22087)
+[2025-10-03 14:40:07 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 14:44:14 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 14:44:15 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:44:15 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:44:15 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:28741)
+[2025-10-03 14:44:15 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 14:45:56 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 14:45:56 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:45:56 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:45:56 INF] Conectado 190.1.0.13:5100 en 11ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:25188)
+[2025-10-03 14:45:56 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 14:48:05 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 14:48:13 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:48:13 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:48:13 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:62502)
+[2025-10-03 14:48:13 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 14:51:20 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-03 14:51:20 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:51:20 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:51:20 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:61889)
+[2025-10-03 14:51:20 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 14:52:33 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:52:33 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:52:33 INF] Conectado 190.1.0.13:5100 en 4ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:61901)
+[2025-10-03 14:52:33 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 14:57:32 INF] Conexión a Redis establecida en: localhost:2009
+[2025-10-03 14:57:32 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 14:57:32 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 14:57:32 INF] Conectado 190.1.0.13:5100 en 18ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:3293)
+[2025-10-03 14:57:32 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 15:01:43 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 15:01:43 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 15:01:43 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:58356)
+[2025-10-03 15:01:43 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 15:01:52 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 15:01:52 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 15:01:52 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:15534)
+[2025-10-03 15:01:52 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 15:02:18 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 15:02:18 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 15:02:19 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:15551)
+[2025-10-03 15:02:19 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 15:04:08 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 15:04:08 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 15:04:08 INF] BoxMonitorService iniciando
+[2025-10-03 15:04:08 INF] Inicializando cajas en Redis...
+[2025-10-03 15:04:08 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:7315)
+[2025-10-03 15:04:09 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 15:04:09 INF] Caja con Serial 00000000 guardada en Redis durante la inicialización
+[2025-10-03 15:04:09 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:04:09 INF] Caja con Serial 91001489 guardada en Redis durante la inicialización
+[2025-10-03 15:04:09 INF] Caja con Serial 94001591 guardada en Redis durante la inicialización
+[2025-10-03 15:04:09 INF] Caja con Serial 94001577 guardada en Redis durante la inicialización
+[2025-10-03 15:04:09 INF] Caja con Serial 89054143 guardada en Redis durante la inicialización
+[2025-10-03 15:04:09 INF] Caja con Serial 89053478 guardada en Redis durante la inicialización
+[2025-10-03 15:04:09 INF] Caja con Serial 89052003 guardada en Redis durante la inicialización
+[2025-10-03 15:04:09 INF] Caja con Serial 89054218 guardada en Redis durante la inicialización
+[2025-10-03 15:04:09 INF] Caja con Serial 89054237 guardada en Redis durante la inicialización
+[2025-10-03 15:04:09 INF] Caja con Serial 89053919 guardada en Redis durante la inicialización
+[2025-10-03 15:04:09 INF] Inicialización de cajas en Redis completada. Total: 10 cajas
+[2025-10-03 15:04:09 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:04:19 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:04:29 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:04:39 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:04:50 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:05:00 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:05:10 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:05:20 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:05:30 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:05:40 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:05:46 WRN] Failed to determine the https port for redirect.
+[2025-10-03 15:05:46 INF] Recibido medidor: 14455994948
+[2025-10-03 15:05:46 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 19, Disponibles: 36)
+[2025-10-03 15:05:46 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 15:05:46 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 15:05:46 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 15:05:46 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 15:05:46 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182885
+[2025-10-03 15:05:46 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 15:05:46 INF] NumOrig:6182885 NumHex: H5E57E5~
+[2025-10-03 15:05:46 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57E5~D8E0
+[2025-10-03 15:05:46 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57E5~D8E0 ] 
+[2025-10-03 15:05:46 INF] Enviando MensajeOutIp al HSM 89054218 en 181.205.174.162:5104
+[2025-10-03 15:05:50 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:05:56 ERR] Error en comunicación con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+[2025-10-03 15:05:56 ERR] Error al enviar mensaje al HSM: Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 228
+[2025-10-03 15:06:00 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:06:10 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:06:20 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:06:30 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:06:40 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:06:50 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:07:00 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:07:10 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:07:20 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:07:30 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:07:40 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:07:50 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:08:00 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:08:10 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:08:20 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:08:30 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:08:40 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:08:50 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:09:00 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:09:10 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:09:20 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:09:30 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:09:40 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:09:50 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:10:00 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:10:10 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:10:20 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:10:30 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:10:40 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:10:51 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:11:01 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:11:11 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:11:57 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 15:11:57 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 15:11:57 INF] BoxMonitorService iniciando
+[2025-10-03 15:11:57 INF] Inicializando cajas en Redis...
+[2025-10-03 15:11:57 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:60505)
+[2025-10-03 15:11:57 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 15:11:58 INF] Caja con Serial 00000000 guardada en Redis durante la inicialización
+[2025-10-03 15:11:58 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:11:58 INF] Caja con Serial 91001489 guardada en Redis durante la inicialización
+[2025-10-03 15:11:58 INF] Caja con Serial 94001591 guardada en Redis durante la inicialización
+[2025-10-03 15:11:58 INF] Caja con Serial 94001577 guardada en Redis durante la inicialización
+[2025-10-03 15:11:58 INF] Caja con Serial 89054143 guardada en Redis durante la inicialización
+[2025-10-03 15:11:58 INF] Caja con Serial 89053478 guardada en Redis durante la inicialización
+[2025-10-03 15:11:58 INF] Caja con Serial 89052003 guardada en Redis durante la inicialización
+[2025-10-03 15:11:58 INF] Caja con Serial 89054218 guardada en Redis durante la inicialización
+[2025-10-03 15:11:58 INF] Caja con Serial 89054237 guardada en Redis durante la inicialización
+[2025-10-03 15:11:58 INF] Caja con Serial 89053919 guardada en Redis durante la inicialización
+[2025-10-03 15:11:58 INF] Inicialización de cajas en Redis completada. Total: 10 cajas
+[2025-10-03 15:11:58 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:12:09 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:12:14 WRN] Failed to determine the https port for redirect.
+[2025-10-03 15:12:14 INF] Recibido medidor: 14455994948
+[2025-10-03 15:12:14 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 19, Disponibles: 36)
+[2025-10-03 15:12:14 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 15:12:14 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 15:12:14 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 15:12:14 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 15:12:14 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182892
+[2025-10-03 15:12:14 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 15:12:14 INF] NumOrig:6182892 NumHex: H5E57EC~
+[2025-10-03 15:12:14 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57EC~B8C6
+[2025-10-03 15:12:14 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57EC~B8C6 ] 
+[2025-10-03 15:12:14 INF] Enviando MensajeOutIp al HSM 89054218 en 181.205.174.162:5104
+[2025-10-03 15:12:19 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:12:24 ERR] Error en comunicación con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+[2025-10-03 15:12:24 ERR] Error al enviar mensaje al HSM: Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 213
+[2025-10-03 15:12:29 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:12:39 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:12:49 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:12:59 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:13:09 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:13:20 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 15:13:20 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 15:13:20 INF] BoxMonitorService iniciando
+[2025-10-03 15:13:20 INF] Inicializando cajas en Redis...
+[2025-10-03 15:13:20 INF] Conectado 190.1.0.13:5100 en 4ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:42284)
+[2025-10-03 15:13:20 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 15:13:20 INF] Caja con Serial 00000000 guardada en Redis durante la inicialización
+[2025-10-03 15:13:20 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:13:20 INF] Caja con Serial 91001489 guardada en Redis durante la inicialización
+[2025-10-03 15:13:20 INF] Caja con Serial 94001591 guardada en Redis durante la inicialización
+[2025-10-03 15:13:20 INF] Caja con Serial 94001577 guardada en Redis durante la inicialización
+[2025-10-03 15:13:20 INF] Caja con Serial 89054143 guardada en Redis durante la inicialización
+[2025-10-03 15:13:20 INF] Caja con Serial 89053478 guardada en Redis durante la inicialización
+[2025-10-03 15:13:20 INF] Caja con Serial 89052003 guardada en Redis durante la inicialización
+[2025-10-03 15:13:20 INF] Caja con Serial 89054218 guardada en Redis durante la inicialización
+[2025-10-03 15:13:20 INF] Caja con Serial 89054237 guardada en Redis durante la inicialización
+[2025-10-03 15:13:20 INF] Caja con Serial 89053919 guardada en Redis durante la inicialización
+[2025-10-03 15:13:20 INF] Inicialización de cajas en Redis completada. Total: 10 cajas
+[2025-10-03 15:13:47 WRN] Failed to determine the https port for redirect.
+[2025-10-03 15:13:48 INF] Recibido medidor: 14455994948
+[2025-10-03 15:13:48 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 19, Disponibles: 36)
+[2025-10-03 15:13:48 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 15:13:48 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 15:13:48 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 15:13:48 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 15:13:48 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182893
+[2025-10-03 15:13:48 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 15:13:48 INF] NumOrig:6182893 NumHex: H5E57ED~
+[2025-10-03 15:13:48 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57ED~88C4
+[2025-10-03 15:13:48 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57ED~88C4 ] 
+[2025-10-03 15:13:48 INF] Enviando MensajeOutIp al HSM 89054218 en 181.205.174.162:5104
+[2025-10-03 15:13:58 ERR] Error en comunicación con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+[2025-10-03 15:13:58 ERR] Error al enviar mensaje al HSM: Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 213
+[2025-10-03 15:22:40 INF] Contador global tokenergy:counter:global inicializado a 0
+[2025-10-03 15:22:40 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 15:22:40 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 15:22:40 INF] BoxMonitorService iniciando
+[2025-10-03 15:22:40 INF] Inicializando cajas en Redis...
+[2025-10-03 15:22:40 INF] Conectado 190.1.0.13:5100 en 11ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:52919)
+[2025-10-03 15:22:40 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 15:22:40 INF] Caja con Serial 00000000 guardada en Redis durante la inicialización
+[2025-10-03 15:22:40 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:22:40 INF] Caja con Serial 91001489 guardada en Redis durante la inicialización
+[2025-10-03 15:22:40 INF] Caja con Serial 94001591 guardada en Redis durante la inicialización
+[2025-10-03 15:22:40 INF] Caja con Serial 94001577 guardada en Redis durante la inicialización
+[2025-10-03 15:22:40 INF] Caja con Serial 89054143 guardada en Redis durante la inicialización
+[2025-10-03 15:22:40 INF] Caja con Serial 89053478 guardada en Redis durante la inicialización
+[2025-10-03 15:22:40 INF] Caja con Serial 89052003 guardada en Redis durante la inicialización
+[2025-10-03 15:22:40 INF] Caja con Serial 89054218 guardada en Redis durante la inicialización
+[2025-10-03 15:22:40 INF] Caja con Serial 89054237 guardada en Redis durante la inicialización
+[2025-10-03 15:22:40 INF] Caja con Serial 89053919 guardada en Redis durante la inicialización
+[2025-10-03 15:22:40 INF] Inicialización de cajas en Redis completada. Total: 10 cajas
+[2025-10-03 15:23:07 WRN] Failed to determine the https port for redirect.
+[2025-10-03 15:23:07 INF] Recibido medidor: 14455994948
+[2025-10-03 15:23:07 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 19, Disponibles: 36)
+[2025-10-03 15:23:07 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 15:23:07 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 15:23:07 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 15:23:07 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 15:23:07 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182903
+[2025-10-03 15:23:07 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 15:23:07 INF] NumOrig:6182903 NumHex: H5E57F7~
+[2025-10-03 15:23:07 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57F7~B811
+[2025-10-03 15:23:07 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57F7~B811 ] 
+[2025-10-03 15:23:07 INF] Enviando MensajeOutIp al HSM 89054218 en 181.205.174.162:5104
+[2025-10-03 15:23:17 ERR] Error en comunicación con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+[2025-10-03 15:23:17 ERR] Error al enviar mensaje al HSM: Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 213
+[2025-10-03 15:24:52 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 15:24:52 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 15:24:52 INF] BoxMonitorService iniciando
+[2025-10-03 15:24:52 INF] Inicializando cajas en Redis...
+[2025-10-03 15:24:52 INF] Conectado 190.1.0.13:5100 en 9ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:60333)
+[2025-10-03 15:24:52 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 15:24:53 INF] Caja con Serial 00000000 guardada en Redis durante la inicialización
+[2025-10-03 15:24:53 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:24:53 INF] Caja con Serial 91001489 guardada en Redis durante la inicialización
+[2025-10-03 15:24:53 INF] Caja con Serial 94001591 guardada en Redis durante la inicialización
+[2025-10-03 15:24:53 INF] Caja con Serial 94001577 guardada en Redis durante la inicialización
+[2025-10-03 15:24:53 INF] Caja con Serial 89054143 guardada en Redis durante la inicialización
+[2025-10-03 15:24:53 INF] Caja con Serial 89053478 guardada en Redis durante la inicialización
+[2025-10-03 15:24:53 INF] Caja con Serial 89052003 guardada en Redis durante la inicialización
+[2025-10-03 15:24:53 INF] Caja con Serial 89054218 guardada en Redis durante la inicialización
+[2025-10-03 15:24:53 INF] Caja con Serial 89054237 guardada en Redis durante la inicialización
+[2025-10-03 15:24:53 INF] Caja con Serial 89053919 guardada en Redis durante la inicialización
+[2025-10-03 15:24:53 INF] Inicialización de cajas en Redis completada. Total: 10 cajas
+[2025-10-03 15:25:12 WRN] Failed to determine the https port for redirect.
+[2025-10-03 15:25:12 INF] Recibido medidor: 14455994948
+[2025-10-03 15:25:12 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 19, Disponibles: 36)
+[2025-10-03 15:25:12 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 15:25:12 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 15:25:12 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 15:25:12 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 15:25:12 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182905
+[2025-10-03 15:25:12 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 15:25:12 INF] NumOrig:6182905 NumHex: H5E57F9~
+[2025-10-03 15:25:12 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57F9~D815
+[2025-10-03 15:25:12 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E57F9~D815 ] 
+[2025-10-03 15:25:12 INF] Enviando MensajeOutIp al HSM 89054218 en 181.205.174.162:5104
+[2025-10-03 15:25:22 ERR] Error en comunicación con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+[2025-10-03 15:25:22 ERR] Error al enviar mensaje al HSM: Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 237
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 212
+[2025-10-03 15:44:02 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 15:44:02 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 15:44:02 INF] BoxMonitorService iniciando
+[2025-10-03 15:44:02 INF] Inicializando cajas en Redis...
+[2025-10-03 15:44:02 INF] Conectado 190.1.0.13:5100 en 11ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:51739)
+[2025-10-03 15:44:02 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 15:44:03 INF] Caja con Serial 00000000 guardada en Redis durante la inicialización
+[2025-10-03 15:44:03 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:44:03 INF] Caja con Serial 91001489 guardada en Redis durante la inicialización
+[2025-10-03 15:44:03 INF] Caja con Serial 94001591 guardada en Redis durante la inicialización
+[2025-10-03 15:44:03 INF] Caja con Serial 94001577 guardada en Redis durante la inicialización
+[2025-10-03 15:44:03 INF] Caja con Serial 89054143 guardada en Redis durante la inicialización
+[2025-10-03 15:44:03 INF] Caja con Serial 89053478 guardada en Redis durante la inicialización
+[2025-10-03 15:44:03 INF] Caja con Serial 89052003 guardada en Redis durante la inicialización
+[2025-10-03 15:44:03 INF] Caja con Serial 89054218 guardada en Redis durante la inicialización
+[2025-10-03 15:44:03 INF] Caja con Serial 89054237 guardada en Redis durante la inicialización
+[2025-10-03 15:44:03 INF] Caja con Serial 89053919 guardada en Redis durante la inicialización
+[2025-10-03 15:44:03 INF] Inicialización de cajas en Redis completada. Total: 10 cajas
+[2025-10-03 15:44:22 WRN] Failed to determine the https port for redirect.
+[2025-10-03 15:44:22 INF] Recibido medidor: 14455994948
+[2025-10-03 15:44:22 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 19, Disponibles: 36)
+[2025-10-03 15:44:23 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 15:44:23 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 15:44:23 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 15:44:23 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 15:44:23 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182924
+[2025-10-03 15:44:23 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 15:44:23 INF] NumOrig:6182924 NumHex: H5E580C~
+[2025-10-03 15:44:23 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E580C~76D4
+[2025-10-03 15:44:23 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E580C~76D4 ] 
+[2025-10-03 15:44:23 INF] Enviando MensajeOutIp al HSM 89054218 en 181.205.174.162:5104
+[2025-10-03 15:44:23 INF] Intento 1/3 de envío a HSM 181.205.174.162:5104
+[2025-10-03 15:44:33 ERR] Error en comunicación con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 330
+[2025-10-03 15:44:33 ERR] Error en intento 1/3 con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 330
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 263
+[2025-10-03 15:44:33 WRN] Contador de fallos incrementado para HSM 89054218 (181.205.174.162:5104): 1 fallos
+[2025-10-03 15:44:33 INF] HSM alternativo seleccionado: 91001489 (1111:1111)
+[2025-10-03 15:44:33 INF] Reintentando con HSM alternativo: 1111:1111
+[2025-10-03 15:44:33 INF] Intento 2/3 de envío a HSM 1111:1111
+[2025-10-03 15:44:33 ERR] Error en comunicación con HSM 1111:1111 - Se ha intentado una operación de socket en una red no accesible.
+System.Net.Sockets.SocketException (10051): Se ha intentado una operación de socket en una red no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(Task task)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+[2025-10-03 15:44:33 ERR] Error en intento 2/3 con HSM 1111:1111 - Se ha intentado una operación de socket en una red no accesible.
+System.Net.Sockets.SocketException (10051): Se ha intentado una operación de socket en una red no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(Task task)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 263
+[2025-10-03 15:44:33 WRN] Contador de fallos incrementado para HSM 91001489 (1111:1111): 1 fallos
+[2025-10-03 15:44:33 INF] HSM alternativo seleccionado: 89054143 (190.1.3.36:5100)
+[2025-10-03 15:44:33 INF] Reintentando con HSM alternativo: 190.1.3.36:5100
+[2025-10-03 15:44:33 INF] Intento 3/3 de envío a HSM 190.1.3.36:5100
+[2025-10-03 15:44:35 ERR] Error en comunicación con HSM 190.1.3.36:5100 - No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+System.Net.Sockets.SocketException (10061): No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(Task task)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+[2025-10-03 15:44:35 ERR] Error en intento 3/3 con HSM 190.1.3.36:5100 - No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+System.Net.Sockets.SocketException (10061): No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(Task task)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 263
+[2025-10-03 15:44:35 WRN] Contador de fallos incrementado para HSM 89054143 (190.1.3.36:5100): 1 fallos
+[2025-10-03 15:44:35 ERR] Error al enviar mensaje al HSM: Error de comunicación después de 3 intentos. Último error: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+System.Exception: Error de comunicación después de 3 intentos. Último error: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 304
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 220
+[2025-10-03 15:51:43 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 15:51:43 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 15:51:43 INF] BoxMonitorService iniciando
+[2025-10-03 15:51:43 INF] Inicializando cajas en Redis...
+[2025-10-03 15:51:43 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:50983)
+[2025-10-03 15:51:43 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 15:51:43 INF] Caja con Serial 00000000 guardada en Redis durante la inicialización
+[2025-10-03 15:51:43 INF] Guardadas 10 cajas en Redis
+[2025-10-03 15:51:43 INF] Caja con Serial 91001489 guardada en Redis durante la inicialización
+[2025-10-03 15:51:43 INF] Caja con Serial 94001591 guardada en Redis durante la inicialización
+[2025-10-03 15:51:43 INF] Caja con Serial 94001577 guardada en Redis durante la inicialización
+[2025-10-03 15:51:43 INF] Caja con Serial 89054143 guardada en Redis durante la inicialización
+[2025-10-03 15:51:43 INF] Caja con Serial 89053478 guardada en Redis durante la inicialización
+[2025-10-03 15:51:43 INF] Caja con Serial 89052003 guardada en Redis durante la inicialización
+[2025-10-03 15:51:43 INF] Caja con Serial 89054218 guardada en Redis durante la inicialización
+[2025-10-03 15:51:43 INF] Caja con Serial 89054237 guardada en Redis durante la inicialización
+[2025-10-03 15:51:43 INF] Caja con Serial 89053919 guardada en Redis durante la inicialización
+[2025-10-03 15:51:43 INF] Inicialización de cajas en Redis completada. Total: 10 cajas
+[2025-10-03 15:52:15 WRN] Failed to determine the https port for redirect.
+[2025-10-03 15:52:16 INF] Recibido medidor: 14455994948
+[2025-10-03 15:52:16 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 19, Disponibles: 36)
+[2025-10-03 15:52:16 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 15:52:16 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 15:52:16 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 15:52:16 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 15:52:16 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182932
+[2025-10-03 15:52:16 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 15:52:16 INF] NumOrig:6182932 NumHex: H5E5814~
+[2025-10-03 15:52:16 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E5814~46A2
+[2025-10-03 15:52:16 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E5814~46A2 ] 
+[2025-10-03 15:52:16 INF] Enviando MensajeOutIp al HSM 89054218 en 181.205.174.162:5104
+[2025-10-03 15:52:16 INF] Intento 1/3 de envío a HSM 181.205.174.162:5104
+[2025-10-03 15:52:26 ERR] Error en comunicación con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 330
+[2025-10-03 15:52:26 ERR] Error en intento 1/3 con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 330
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 263
+[2025-10-03 15:52:26 WRN] Contador de fallos incrementado para HSM 89054218 (181.205.174.162:5104): 1 fallos
+[2025-10-03 15:52:26 INF] HSM alternativo seleccionado: 91001489 (1111:1111)
+[2025-10-03 15:52:26 INF] Reintentando con HSM alternativo: 1111:1111
+[2025-10-03 15:52:26 INF] Intento 2/3 de envío a HSM 1111:1111
+[2025-10-03 15:52:26 ERR] Error en comunicación con HSM 1111:1111 - Se ha intentado una operación de socket en una red no accesible.
+System.Net.Sockets.SocketException (10051): Se ha intentado una operación de socket en una red no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(Task task)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+[2025-10-03 15:52:26 ERR] Error en intento 2/3 con HSM 1111:1111 - Se ha intentado una operación de socket en una red no accesible.
+System.Net.Sockets.SocketException (10051): Se ha intentado una operación de socket en una red no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(Task task)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 263
+[2025-10-03 15:52:26 WRN] Contador de fallos incrementado para HSM 91001489 (1111:1111): 1 fallos
+[2025-10-03 15:52:26 INF] HSM alternativo seleccionado: 89054143 (190.1.3.36:5100)
+[2025-10-03 15:52:26 INF] Reintentando con HSM alternativo: 190.1.3.36:5100
+[2025-10-03 15:52:26 INF] Intento 3/3 de envío a HSM 190.1.3.36:5100
+[2025-10-03 15:52:26 INF] Conectado al HSM en 190.1.3.36:5100
+[2025-10-03 15:52:26 INF] Mensaje enviado exitosamente (60 bytes)
+[2025-10-03 15:52:26 INF] Respuesta IP recibida: 001A544F4B454E3D3435303934313036353934353835393834373633 (28 bytes)
+[2025-10-03 15:52:26 INF] Comunicación exitosa con HSM 190.1.3.36:5100 en intento 3
+[2025-10-03 15:52:26 INF] Respuesta del HSM: 001A544F4B454E3D3435303934313036353934353835393834373633
+[2025-10-03 15:52:26 INF] Contadores actualizados para HSM 89054218 después de transacción
+[2025-10-03 15:52:26 INF] Contador global incrementado a: 1 para transacción exitosa con HSM 89054218
+[2025-10-03 16:10:08 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-03 16:10:08 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-03 16:10:08 INF] BoxMonitorService iniciando
+[2025-10-03 16:10:08 INF] Inicializando cajas en Redis...
+[2025-10-03 16:10:08 INF] Conectado 190.1.0.13:5100 en 18ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:44188)
+[2025-10-03 16:10:08 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-03 16:10:09 INF] Caja con Serial 00000000 guardada en Redis durante la inicialización
+[2025-10-03 16:10:09 INF] Guardadas 10 cajas en Redis
+[2025-10-03 16:10:09 INF] Caja con Serial 91001489 guardada en Redis durante la inicialización
+[2025-10-03 16:10:09 INF] Caja con Serial 94001591 guardada en Redis durante la inicialización
+[2025-10-03 16:10:09 INF] Caja con Serial 94001577 guardada en Redis durante la inicialización
+[2025-10-03 16:10:09 INF] Caja con Serial 89054143 guardada en Redis durante la inicialización
+[2025-10-03 16:10:09 INF] Caja con Serial 89053478 guardada en Redis durante la inicialización
+[2025-10-03 16:10:09 INF] Caja con Serial 89052003 guardada en Redis durante la inicialización
+[2025-10-03 16:10:09 INF] Caja con Serial 89054218 guardada en Redis durante la inicialización
+[2025-10-03 16:10:09 INF] Caja con Serial 89054237 guardada en Redis durante la inicialización
+[2025-10-03 16:10:09 INF] Caja con Serial 89053919 guardada en Redis durante la inicialización
+[2025-10-03 16:10:09 INF] Inicialización de cajas en Redis completada. Total: 10 cajas
+[2025-10-03 16:10:33 WRN] Failed to determine the https port for redirect.
+[2025-10-03 16:10:33 INF] Recibido medidor: 14455994948
+[2025-10-03 16:10:33 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 19, Disponibles: 36)
+[2025-10-03 16:10:33 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-03 16:10:33 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-03 16:10:33 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-03 16:10:33 INF] Serial: [14455994948] MeterPanVer: [P600727144559949487~]
+[2025-10-03 16:10:33 INF] STS6 TKE bClase:1, bSubClase:2, Serial:14455994948 (MeterPAN:600727144559949487), TI:1, EA:7, TCT:2, TransferAmount:500, sTID:6182950
+[2025-10-03 16:10:33 INF] Transfer Amount ValorOrig: 500 Valor: 500 Resultado: H1388~ Respuesta: OK
+[2025-10-03 16:10:33 INF] NumOrig:6182950 NumHex: H5E5826~
+[2025-10-03 16:10:33 INF] SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E5826~2653
+[2025-10-03 16:10:33 INF] Header: [ $00$41$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VCN3~P600727144559949487~N1~N7~N2~N2~H1388~H5E5826~2653 ] 
+[2025-10-03 16:10:34 INF] Solicitud d98e7cac-36a4-4e10-8409-200f1909240f (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-10-03 16:10:34 INF] Enviando MensajeOutIp al HSM 89054218 en 181.205.174.162:5104
+[2025-10-03 16:10:34 INF] Intento 1/3 de envío a HSM 181.205.174.162:5104
+[2025-10-03 16:10:44 ERR] Error en comunicación con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 330
+[2025-10-03 16:10:44 ERR] Error en intento 1/3 con HSM 181.205.174.162:5104 - Timeout al conectar con HSM en 181.205.174.162:5104
+System.TimeoutException: Timeout al conectar con HSM en 181.205.174.162:5104
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 330
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 263
+[2025-10-03 16:10:44 WRN] Contador de fallos incrementado para HSM 89054218 (181.205.174.162:5104): 1 fallos
+[2025-10-03 16:10:44 INF] HSM alternativo seleccionado: 91001489 (1111:1111)
+[2025-10-03 16:10:44 INF] Reintentando con HSM alternativo: 1111:1111
+[2025-10-03 16:10:44 INF] Intento 2/3 de envío a HSM 1111:1111
+[2025-10-03 16:10:44 ERR] Error en comunicación con HSM 1111:1111 - Se ha intentado una operación de socket en una red no accesible.
+System.Net.Sockets.SocketException (10051): Se ha intentado una operación de socket en una red no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(Task task)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+[2025-10-03 16:10:44 ERR] Error en intento 2/3 con HSM 1111:1111 - Se ha intentado una operación de socket en una red no accesible.
+System.Net.Sockets.SocketException (10051): Se ha intentado una operación de socket en una red no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(Task task)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmInternalAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+   at TokenergyEpmApi.Services.Domain.CommsService.SendToHsmAsync(String host, Int32 port, Object message, Boolean isIpMessage, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 263
+[2025-10-03 16:10:44 WRN] Contador de fallos incrementado para HSM 91001489 (1111:1111): 1 fallos
+[2025-10-03 16:10:44 INF] HSM alternativo seleccionado: 89054143 (190.1.3.36:5100)
+[2025-10-03 16:10:44 INF] Reintentando con HSM alternativo: 190.1.3.36:5100
+[2025-10-03 16:10:44 INF] Intento 3/3 de envío a HSM 190.1.3.36:5100
+[2025-10-03 16:10:44 INF] Conectado al HSM en 190.1.3.36:5100
+[2025-10-03 16:10:44 INF] Mensaje enviado exitosamente (60 bytes)
+[2025-10-03 16:10:44 INF] Respuesta IP recibida: 001A544F4B454E3D3930363935343332323935323935373237373336 (28 bytes)
+[2025-10-03 16:10:44 INF] Comunicación exitosa con HSM 190.1.3.36:5100 en intento 3
+[2025-10-03 16:10:44 INF] Respuesta del HSM: 001A544F4B454E3D3930363935343332323935323935373237373336
+[2025-10-03 16:10:44 INF] Respuesta d98e7cac-36a4-4e10-8409-200f1909240f (Global=1, HSM=20) publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-10-03 16:10:44 INF] Contadores actualizados para HSM 89054218 después de transacción
+[2025-10-03 16:10:44 INF] Contador Global=2 Hsm=20 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-10-03 16:10:44 INF] Contador global incrementado a: 2 para transacción exitosa con HSM 89054218

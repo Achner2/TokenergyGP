@@ -1,0 +1,7 @@
+[2025-09-03 08:31:09 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-03 08:31:09 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-03 08:31:09 INF] Conectado 190.1.0.13:5100 en 13ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:50069)
+[2025-09-03 08:31:09 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-03 09:06:09 WRN] Failed to determine the https port for redirect.
+[2025-09-03 09:07:39 INF] Iniciando generación de token para Serial: 14367054815
+[2025-09-03 09:07:39 INF] Parámetros STS encontrados para Serial 14367054815: {"Serial":"14367054815","MeterPAN":null,"MeterPANVerSts":null,"KRN":"01","KT":null,"KEN":"255","BaseDate":"0001-01-01T00:00:00.0000000","SGC":"600480","EA":"07","TCT":"2","TI":"01","DKGA":"02","VUDK":null,"$type":"MeterParamsDto"}

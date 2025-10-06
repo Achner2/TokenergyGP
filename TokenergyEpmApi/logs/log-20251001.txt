@@ -1,0 +1,357 @@
+[2025-10-01 08:45:03 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 08:45:03 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 08:45:03 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 08:45:04 INF] Conectado 190.1.0.13:5100 en 428ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:40454)
+[2025-10-01 08:45:04 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 08:45:16 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 08:45:16 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 08:45:16 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 08:45:16 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:20453)
+[2025-10-01 08:45:16 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 08:55:09 WRN] Failed to determine the https port for redirect.
+[2025-10-01 08:55:09 INF] Recibido medidor: 12345678901234567
+[2025-10-01 08:55:09 INF] Procesando serial: '12345678901234567' (Longitud: 17)
+[2025-10-01 08:55:09 ERR] ERROR: Longitud de serial incorrecta (17). Debe ser 11, 13 o 18 digitos
+[2025-10-01 08:55:09 ERR] Error: ERROR: Longitud de serial incorrecta (17). Debe ser 11, 13 o 18 digitos
+[2025-10-01 08:55:46 INF] Recibido medidor: 1234567890123
+[2025-10-01 08:55:46 INF] Procesando serial: '1234567890123' (Longitud: 13)
+[2025-10-01 08:55:46 ERR] ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 08:55:46 ERR] Error: ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 08:57:18 INF] Recibido medidor: 1234567890123
+[2025-10-01 08:57:18 INF] Procesando serial: '1234567890123' (Longitud: 13)
+[2025-10-01 08:57:18 ERR] ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 08:57:18 ERR] Error: ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 09:06:40 INF] Recibido medidor: 1234567890123
+[2025-10-01 09:06:40 INF] Procesando serial: '1234567890123' (Longitud: 13)
+[2025-10-01 09:06:40 ERR] ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 09:06:40 ERR] Error: ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 09:13:21 INF] Recibido medidor: 1234567890122
+[2025-10-01 09:13:21 INF] Procesando serial: '1234567890122' (Longitud: 13)
+[2025-10-01 09:13:21 ERR] ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 09:13:21 ERR] Error: ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 09:18:09 INF] Recibido medidor: 1234567890124
+[2025-10-01 09:18:09 INF] Procesando serial: '1234567890124' (Longitud: 13)
+[2025-10-01 09:18:09 ERR] ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 09:18:09 ERR] Error: ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 09:19:29 INF] Recibido medidor: 1234567890124
+[2025-10-01 09:19:29 INF] Procesando serial: '1234567890124' (Longitud: 13)
+[2025-10-01 09:19:29 ERR] ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 09:19:29 ERR] Error: ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 09:20:47 INF] Recibido medidor: 1234567890124
+[2025-10-01 09:20:47 INF] Procesando serial: '1234567890124' (Longitud: 13)
+[2025-10-01 09:20:47 ERR] ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 09:20:47 ERR] Error: ERROR: LUHN digit error - Serial de 13 digitos invalido
+[2025-10-01 09:23:37 INF] Recibido medidor: 123456789012
+[2025-10-01 09:23:37 INF] Procesando serial: '123456789012' (Longitud: 12)
+[2025-10-01 09:23:37 ERR] ERROR: Longitud de serial incorrecta (12). Debe ser 11, 13 o 18 digitos
+[2025-10-01 09:23:37 ERR] Error: ERROR: Longitud de serial incorrecta (12). Debe ser 11, 13 o 18 digitos
+[2025-10-01 09:24:29 INF] Recibido medidor: 12345678903
+[2025-10-01 09:24:29 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 09:24:29 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 09:26:00 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 09:26:00 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 09:26:00 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 09:26:00 INF] Conectado 190.1.0.13:5100 en 12ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:30089)
+[2025-10-01 09:26:00 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 09:26:48 WRN] Failed to determine the https port for redirect.
+[2025-10-01 09:26:48 INF] Recibido medidor: 12345678903
+[2025-10-01 09:26:48 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 09:26:48 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 09:28:35 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 09:28:35 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 09:28:35 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 09:28:35 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:49122)
+[2025-10-01 09:28:35 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 09:28:46 WRN] Failed to determine the https port for redirect.
+[2025-10-01 09:28:46 INF] Recibido medidor: 12345678903
+[2025-10-01 09:28:46 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 09:28:46 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 09:29:08 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 09:29:08 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 09:29:08 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 09:29:08 INF] Conectado 190.1.0.13:5100 en 11ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:9201)
+[2025-10-01 09:29:08 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 09:29:15 WRN] Failed to determine the https port for redirect.
+[2025-10-01 09:29:15 INF] Recibido medidor: 12345678903
+[2025-10-01 09:29:15 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 09:29:15 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 10:21:56 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 10:21:56 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 10:21:56 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 10:21:56 INF] Conectado 190.1.0.13:5100 en 16ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:2610)
+[2025-10-01 10:21:56 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 10:22:07 WRN] Failed to determine the https port for redirect.
+[2025-10-01 10:22:07 INF] Recibido medidor: 12345678903
+[2025-10-01 10:22:09 ERR] Error al consultar SGC: El nombre de objeto 'RelacionNitSgc' no es válido.
+Microsoft.Data.SqlClient.SqlException (0x80131904): El nombre de objeto 'RelacionNitSgc' no es válido.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at TokenergyEpmApi.Services.Domain.TokenService.ObtenerSgcDesdeBaseAsync(String nit, String proyecto, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 172
+ClientConnectionId:f0d6bc77-7c22-4a67-ba46-d6bddc894b15
+Error Number:208,State:1,Class:16
+[2025-10-01 10:22:09 ERR] No se pudo determinar el SGC para NIT: 900123456 o Proyecto: EPM
+[2025-10-01 10:23:59 INF] Recibido medidor: 12345678903
+[2025-10-01 10:23:59 ERR] Error al consultar SGC: El nombre de objeto 'RelacionNitSgc' no es válido.
+Microsoft.Data.SqlClient.SqlException (0x80131904): El nombre de objeto 'RelacionNitSgc' no es válido.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at TokenergyEpmApi.Services.Domain.TokenService.ObtenerSgcDesdeBaseAsync(String nit, String proyecto, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 172
+ClientConnectionId:f0d6bc77-7c22-4a67-ba46-d6bddc894b15
+Error Number:208,State:1,Class:16
+[2025-10-01 10:23:59 ERR] No se pudo determinar el SGC para NIT: 900123456 o Proyecto: EMPRESAS PUBLICAS DE MEDELLIN
+[2025-10-01 10:32:42 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 10:32:42 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 10:32:42 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 10:32:42 INF] Conectado 190.1.0.13:5100 en 5ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:29433)
+[2025-10-01 10:32:42 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 10:33:00 WRN] Failed to determine the https port for redirect.
+[2025-10-01 10:33:00 INF] Recibido medidor: 12345678903
+[2025-10-01 10:33:00 ERR] No se pudo determinar el SGC para NIT: 900123456 o Proyecto: EMPRESAS PUBLICAS DE MEDELLIN
+[2025-10-01 10:33:46 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 10:33:46 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 10:33:46 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 10:33:46 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:29457)
+[2025-10-01 10:33:46 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 10:34:00 WRN] Failed to determine the https port for redirect.
+[2025-10-01 10:34:00 INF] Recibido medidor: 12345678903
+[2025-10-01 10:34:06 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 10:34:06 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 10:34:51 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 10:34:52 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 10:34:52 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 10:34:52 INF] Conectado 190.1.0.13:5100 en 14ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:29479)
+[2025-10-01 10:34:52 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 10:34:59 WRN] Failed to determine the https port for redirect.
+[2025-10-01 10:35:00 INF] Recibido medidor: 12345678903
+[2025-10-01 10:35:00 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 10:35:00 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 11:44:01 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 11:44:01 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 11:44:01 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 11:44:01 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:14589)
+[2025-10-01 11:44:01 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 11:44:05 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 11:44:06 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 11:44:06 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 11:44:06 INF] Conectado 190.1.0.13:5100 en 17ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:14598)
+[2025-10-01 11:44:06 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 11:44:22 WRN] Failed to determine the https port for redirect.
+[2025-10-01 11:44:22 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Cannot resolve scoped service 'System.String' from root provider.
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteValidator.ValidateResolution(ServiceCallSite callSite, IServiceScope scope, IServiceScope rootScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.OnResolve(ServiceCallSite callSite, IServiceScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Program.<>c.<<Main>$>b__0_5(IServiceProvider provider) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Program.cs:line 111
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitFactory(FactoryCallSite factoryCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitRootCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.CreateServiceAccessor(ServiceIdentifier serviceIdentifier)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.GetOrAdd(TKey key, Func`2 valueFactory)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Program.<>c.<<Main>$>b__0_2(IServiceProvider provider) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Program.cs:line 83
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitFactory(FactoryCallSite factoryCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.RuntimeServiceProviderEngine.<>c__DisplayClass4_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.GetService(IServiceProvider sp, Type type, Type requiredBy, Boolean hasDefaultValue, Object key)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ReflectionFactoryServiceOnlyFixed(ConstructorInvoker invoker, FactoryParameterContext[] parameters, Type declaringType, IServiceProvider serviceProvider)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.<>c__DisplayClass17_1.<CreateFactoryReflection>b__4(IServiceProvider serviceProvider, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-10-01 11:45:55 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 11:45:55 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 11:45:55 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 11:45:55 INF] Conectado 190.1.0.13:5100 en 9ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:34330)
+[2025-10-01 11:45:55 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 11:46:17 WRN] Failed to determine the https port for redirect.
+[2025-10-01 11:46:17 INF] Recibido medidor: 12345678903
+[2025-10-01 11:46:17 INF] HSM seleccionado: 89054237 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-01 11:46:17 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 11:46:17 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 11:47:49 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 11:47:50 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 11:47:50 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 11:47:50 INF] Conectado 190.1.0.13:5100 en 17ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:42826)
+[2025-10-01 11:47:50 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 11:47:50 INF] Guardadas 10 cajas en Redis
+[2025-10-01 11:48:00 INF] Guardadas 10 cajas en Redis
+[2025-10-01 11:48:10 INF] Guardadas 10 cajas en Redis
+[2025-10-01 11:48:20 INF] Guardadas 10 cajas en Redis
+[2025-10-01 11:48:30 INF] Guardadas 10 cajas en Redis
+[2025-10-01 11:48:40 INF] Guardadas 10 cajas en Redis
+[2025-10-01 11:49:01 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 11:49:01 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 11:49:01 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 11:49:01 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:31260)
+[2025-10-01 11:49:01 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 11:49:12 WRN] Failed to determine the https port for redirect.
+[2025-10-01 11:49:13 INF] Recibido medidor: 12345678903
+[2025-10-01 11:49:13 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-01 11:49:13 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 11:49:13 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 11:49:40 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 11:49:40 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 11:49:40 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 11:49:40 INF] Conectado 190.1.0.13:5100 en 5ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:31271)
+[2025-10-01 11:49:40 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 11:49:47 WRN] Failed to determine the https port for redirect.
+[2025-10-01 11:49:47 INF] Recibido medidor: 12345678903
+[2025-10-01 11:49:48 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-01 11:49:48 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 11:49:48 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 13:13:37 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 13:13:37 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 13:13:37 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 13:13:37 INF] Conectado 190.1.0.13:5100 en 5ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:28763)
+[2025-10-01 13:13:37 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 13:13:50 WRN] Failed to determine the https port for redirect.
+[2025-10-01 13:13:51 INF] Recibido medidor: 12345678903
+[2025-10-01 13:13:51 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-01 13:13:51 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-01 13:13:51 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 13:13:51 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 14:09:29 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 14:09:29 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 14:09:29 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 14:09:29 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:10750)
+[2025-10-01 14:09:30 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 14:09:42 WRN] Failed to determine the https port for redirect.
+[2025-10-01 14:09:42 INF] Recibido medidor: 12345678903
+[2025-10-01 14:09:43 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-01 14:09:43 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-01 14:09:43 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 14:09:43 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 14:35:49 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 14:35:49 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 14:35:49 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 14:35:49 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:25615)
+[2025-10-01 14:35:49 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 14:36:12 WRN] Failed to determine the https port for redirect.
+[2025-10-01 14:36:12 INF] Recibido medidor: 12345678903
+[2025-10-01 14:36:13 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-01 14:36:14 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-01 14:36:14 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 14:36:14 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 14:36:43 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 14:36:43 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 14:36:43 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 14:36:43 INF] Conectado 190.1.0.13:5100 en 10ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:25636)
+[2025-10-01 14:36:43 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 14:36:51 WRN] Failed to determine the https port for redirect.
+[2025-10-01 14:36:51 INF] Recibido medidor: 12345678903
+[2025-10-01 14:36:52 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-01 14:36:52 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-01 14:36:52 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 14:36:52 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 14:46:42 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 14:46:42 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 14:46:42 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 14:46:42 INF] Conectado 190.1.0.13:5100 en 17ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:2572)
+[2025-10-01 14:46:42 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 14:46:54 WRN] Failed to determine the https port for redirect.
+[2025-10-01 14:46:54 INF] Recibido medidor: 12345678903
+[2025-10-01 14:46:54 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-01 14:46:54 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-01 14:46:54 INF] Procesando serial: '12345678903' (Longitud: 11)
+[2025-10-01 14:46:54 INF] MeterPan generado (11->18): 600727123456789030
+[2025-10-01 14:52:06 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 14:52:06 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 14:52:06 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 14:52:06 INF] Conectado 190.1.0.13:5100 en 9ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:54545)
+[2025-10-01 14:52:06 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 14:52:41 WRN] Failed to determine the https port for redirect.
+[2025-10-01 14:52:42 INF] Recibido medidor: 14455994948
+[2025-10-01 14:52:42 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-01 14:52:42 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-01 14:52:42 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-01 14:52:42 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-01 15:01:56 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 15:01:57 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 15:01:57 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 15:01:57 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:55513)
+[2025-10-01 15:01:57 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 15:02:50 WRN] Failed to determine the https port for redirect.
+[2025-10-01 15:02:50 INF] Recibido medidor: 14455994948
+[2025-10-01 15:02:51 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-01 15:02:51 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-01 15:02:51 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-01 15:02:51 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-01 15:02:51 INF] sMensajeOut generado: VC0160072714455994948701070202000000505E4C66
+[2025-10-01 15:03:41 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 15:03:42 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 15:03:42 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 15:03:42 INF] Conectado 190.1.0.13:5100 en 12ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:43613)
+[2025-10-01 15:03:42 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 15:03:59 WRN] Failed to determine the https port for redirect.
+[2025-10-01 15:04:00 INF] Recibido medidor: 14455994948
+[2025-10-01 15:04:00 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-01 15:04:00 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-01 15:04:00 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-01 15:04:00 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-01 15:07:23 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-01 15:07:23 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-01 15:07:23 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-01 15:07:23 INF] Conectado 190.1.0.13:5100 en 107ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:3681)
+[2025-10-01 15:07:23 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-01 15:07:35 WRN] Failed to determine the https port for redirect.
+[2025-10-01 15:07:35 INF] Recibido medidor: 14455994948
+[2025-10-01 15:07:36 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-01 15:07:36 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-01 15:07:36 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-01 15:07:36 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-01 15:07:36 INF] MeterPanVerSts: Serial: [600727144559949487] MeterPanVer: [P600727144559949487~]
+[2025-10-01 15:07:36 INF] sMensajeOut generado: SM?VCN1~P600727144559949487~N01~N07~N2~N2~H1388~H5E4C6B~DD1D
+[2025-10-01 15:54:42 INF] Recibido medidor: 14455994948
+[2025-10-01 15:54:42 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-01 15:54:42 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-01 15:54:42 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-01 15:54:42 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-01 15:54:42 INF] MeterPanVerSts: Serial: [600727144559949487] MeterPanVer: [P600727144559949487~]
+[2025-10-01 15:54:42 INF] sMensajeOut generado: SM?VCN1~P600727144559949487~N01~N07~N2~N2~H1388~H5E4C9A~2E2D

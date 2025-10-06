@@ -1,0 +1,81 @@
+[2025-08-29 08:20:54 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-29 08:20:54 INF] AutoConnect -> 190.1.0.13:5100
+[2025-08-29 08:20:54 INF] Conectado 190.1.0.13:5100 en 17ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:54048)
+[2025-08-29 08:20:54 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-08-29 08:24:40 WRN] Failed to determine the https port for redirect.
+[2025-08-29 08:24:40 INF] TCP >> 131.0.136.90:5100 bytes=424 timeout=8000ms
+[2025-08-29 08:24:40 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-08-29 08:24:40 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-08-29 08:24:40 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-08-29 08:24:40 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-08-29 08:24:40 INF] Conectado 131.0.136.90:5100 en 92ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:1521)
+[2025-08-29 08:24:40 INF] Conectado 131.0.136.90:5100 en 85ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:1522)
+[2025-08-29 08:24:40 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-08-29 08:24:40 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-08-29 08:24:40 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:1521 Error=null
+[2025-08-29 08:24:40 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:1522 Error=null
+[2025-08-29 08:24:41 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=458ms
+[2025-08-29 08:26:55 INF] Transacción c010854f-53ed-4fe7-865d-23fb53ec16ff publicada en Kafka Topic transacciones-hsm Partition [0]
+[2025-08-29 08:27:19 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-29 08:27:19 INF] AutoConnect -> 190.1.0.13:5100
+[2025-08-29 08:27:19 INF] Conectado 190.1.0.13:5100 en 20ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:21415)
+[2025-08-29 08:27:19 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-08-29 08:27:43 WRN] Failed to determine the https port for redirect.
+[2025-08-29 08:27:43 INF] TCP >> 131.0.136.90:5100 bytes=424 timeout=8000ms
+[2025-08-29 08:27:43 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-08-29 08:27:43 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-08-29 08:27:43 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-08-29 08:27:43 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-08-29 08:27:44 INF] Conectado 131.0.136.90:5100 en 76ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:52990)
+[2025-08-29 08:27:44 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-08-29 08:27:44 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:52990 Error=null
+[2025-08-29 08:27:44 INF] Conectado 131.0.136.90:5100 en 46ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:52991)
+[2025-08-29 08:27:44 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-08-29 08:27:44 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:52991 Error=null
+[2025-08-29 08:27:44 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=407ms
+[2025-08-29 08:27:44 INF] Transacción 06c67fbc-3cac-42b0-acb8-456a274c3354 publicada en Kafka Topic transacciones-hsm Partition [0]
+[2025-08-29 08:48:53 INF] AutoConnect -> 190.1.0.13:5100
+[2025-08-29 08:48:53 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-29 08:48:53 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:38829)
+[2025-08-29 08:48:53 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-08-29 08:49:19 WRN] Failed to determine the https port for redirect.
+[2025-08-29 08:49:19 INF] TCP >> 131.0.136.90:5100 bytes=476 timeout=8000ms
+[2025-08-29 08:49:19 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-08-29 08:49:19 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-08-29 08:49:19 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-08-29 08:49:20 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-08-29 08:49:20 INF] Conectado 131.0.136.90:5100 en 86ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:38843)
+[2025-08-29 08:49:20 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-08-29 08:49:20 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:38843 Error=null
+[2025-08-29 08:49:20 INF] Conectado 131.0.136.90:5100 en 101ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:38844)
+[2025-08-29 08:49:20 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-08-29 08:49:20 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:38844 Error=null
+[2025-08-29 08:49:20 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=405ms
+[2025-08-29 08:49:20 INF] Transacción c4dd9607-9a2c-4129-8ac7-00ad077dce65 publicada en Kafka Topic transacciones-hsm Partition [0]
+[2025-08-29 09:05:29 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-29 09:05:29 INF] AutoConnect -> 190.1.0.13:5100
+[2025-08-29 09:05:29 INF] Conectado 190.1.0.13:5100 en 133ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:46185)
+[2025-08-29 09:05:29 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-08-29 09:07:27 WRN] Failed to determine the https port for redirect.
+[2025-08-29 09:07:28 INF] TCP >> 131.0.136.90:5100 bytes=472 timeout=8000ms
+[2025-08-29 09:07:28 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-08-29 09:07:28 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-08-29 09:07:28 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-08-29 09:07:28 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-08-29 09:07:28 INF] Conectado 131.0.136.90:5100 en 147ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:20856)
+[2025-08-29 09:07:28 INF] Conectado 131.0.136.90:5100 en 154ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:20856)
+[2025-08-29 09:07:28 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-08-29 09:07:28 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-08-29 09:07:28 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:20856 Error=null
+[2025-08-29 09:07:28 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:20856 Error=null
+[2025-08-29 09:07:28 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=529ms
+[2025-08-29 09:07:29 INF] Transacción 36375802-ef92-4fb5-b296-ead4a5b5426e publicada en Kafka Topic transacciones-hsm Partition [0]
+[2025-08-29 09:13:56 INF] AutoConnect -> 190.1.0.13:5100
+[2025-08-29 09:13:56 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-29 09:13:57 INF] Conectado 190.1.0.13:5100 en 1008ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:9430)
+[2025-08-29 09:13:57 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-08-29 09:40:25 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-29 09:40:25 INF] AutoConnect -> 190.1.0.13:5100
+[2025-08-29 09:40:25 INF] Conectado 190.1.0.13:5100 en 16ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:13711)
+[2025-08-29 09:40:25 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-08-29 09:40:33 WRN] Failed to determine the https port for redirect.

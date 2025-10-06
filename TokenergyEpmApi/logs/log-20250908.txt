@@ -1,0 +1,113 @@
+[2025-09-08 08:18:05 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-08 08:18:05 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-08 08:18:26 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10053): Se ha anulado una conexión establecida por el software en su equipo host..
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 138
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 104
+[2025-09-08 08:18:26 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-09-08 08:18:27 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-08 08:18:27 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 138
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 104
+[2025-09-08 08:18:27 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-09-08 08:18:28 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-08 08:18:28 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 138
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 104
+[2025-09-08 08:18:28 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-09-08 08:18:30 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-08 08:18:30 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 138
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 104
+[2025-09-08 08:18:30 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-09-08 08:18:34 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-08 08:18:34 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 138
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 104
+[2025-09-08 08:18:34 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-09-08 08:18:42 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-08 08:18:42 INF] Conectado 190.1.0.13:5100 en 11ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:41674)
+[2025-09-08 08:18:42 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-08 08:25:06 WRN] Failed to determine the https port for redirect.
+[2025-09-08 09:14:08 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-08 09:14:08 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-08 09:14:08 INF] Conectado 190.1.0.13:5100 en 53ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:22128)
+[2025-09-08 09:14:08 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-08 09:24:32 WRN] Failed to determine the https port for redirect.
+[2025-09-08 09:24:32 INF] 📤 Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P60072704~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-08 09:24:32 INF] ✅ Respuesta HSM: OK|TOKEN=19003515536404838343
+[2025-09-08 09:26:23 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-08 09:26:23 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-08 09:26:23 INF] Conectado 190.1.0.13:5100 en 10ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:43133)
+[2025-09-08 09:26:23 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-08 09:26:41 WRN] Failed to determine the https port for redirect.
+[2025-09-08 09:26:41 INF] 📤 Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P60072704984~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-08 09:26:41 INF] ✅ Respuesta HSM: OK|TOKEN=22810418483181533080
+[2025-09-08 09:27:22 INF] 📤 Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P600727049841~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-08 09:27:22 INF] ✅ Respuesta HSM: TOKEN=67716166248727802232
+[2025-09-08 09:48:21 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-08 09:48:21 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-08 09:48:21 INF] Conectado 190.1.0.13:5100 en 12ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:51390)
+[2025-09-08 09:48:21 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-08 09:48:47 WRN] Failed to determine the https port for redirect.
+[2025-09-08 09:48:47 INF] 📤 Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P800727042450443693~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-08 09:48:47 INF] Transacción 76a29ecc-3e24-4154-b4d2-4ce4c7856098 publicada en Kafka Topic transacciones-hsm Partition [0]
+[2025-09-08 09:48:47 INF] ✅ Respuesta HSM: TOKEN=58913360121248727007
+[2025-09-08 09:48:47 INF] Transacción 76a29ecc-3e24-4154-b4d2-4ce4c7856098 publicada en Kafka Topic transacciones-hsm Partition [0]
+[2025-09-08 10:17:25 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-08 10:17:25 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-08 10:17:25 INF] Conectado 190.1.0.13:5100 en 15ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:47849)
+[2025-09-08 10:17:25 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-08 10:17:37 WRN] Failed to determine the https port for redirect.
+[2025-09-08 10:17:38 INF] Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P800727042450443693~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-08 10:17:38 ERR] Error publicando solicitud 8564fd14-03bb-4467-b77c-c92649f2d622 en Kafka
+Confluent.Kafka.ProduceException`2[System.String,System.String]: Broker: Invalid topic
+   at Confluent.Kafka.Producer`2.ProduceAsync(TopicPartition topicPartition, Message`2 message, CancellationToken cancellationToken)
+   at TokenergyEpmApi.Services.Domain.KafkaProducerService.PublishTransactionRequestAsync(KafkaTransactionDto dto) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\KafkaProducerService.cs:line 39
+[2025-09-08 10:17:38 INF] Respuesta HSM: TOKEN=89093143694622111398
+[2025-09-08 10:17:38 ERR] Error publicando respuesta 8564fd14-03bb-4467-b77c-c92649f2d622 en Kafka
+Confluent.Kafka.ProduceException`2[System.String,System.String]: Local: Unknown topic
+   at Confluent.Kafka.Producer`2.ProduceAsync(TopicPartition topicPartition, Message`2 message, CancellationToken cancellationToken)
+   at TokenergyEpmApi.Services.Domain.KafkaProducerService.PublishTransactionResponseAsync(KafkaTransactionResponseDto dto) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\KafkaProducerService.cs:line 66
+[2025-09-08 10:23:25 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-08 10:23:25 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-08 10:23:25 INF] Conectado 190.1.0.13:5100 en 12ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:45755)
+[2025-09-08 10:23:25 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-08 10:23:36 WRN] Failed to determine the https port for redirect.
+[2025-09-08 10:23:37 INF] Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P800727042450443693~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-08 10:23:37 INF] Solicitud de478223-c488-4d4d-ba24-884cc285a3fa publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-09-08 10:23:37 INF] Respuesta HSM: TOKEN=60923289475233414317
+[2025-09-08 10:23:37 INF] Respuesta de478223-c488-4d4d-ba24-884cc285a3fa publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-09-08 10:27:27 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-08 10:27:27 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-08 10:27:27 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:12577)
+[2025-09-08 10:27:27 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-08 10:27:47 WRN] Failed to determine the https port for redirect.
+[2025-09-08 10:27:48 INF] Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P984985498594~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-08 10:27:48 INF] Solicitud 969d0e58-8b28-4f35-b9b2-9d65fda5cd42 publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-09-08 10:27:48 INF] Respuesta HSM: TOKEN=67648636474231720570
+[2025-09-08 10:27:48 INF] Respuesta 969d0e58-8b28-4f35-b9b2-9d65fda5cd42 publicada en Kafka Topic TransactionsHsmResponse Partition [0]

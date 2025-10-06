@@ -1,0 +1,372 @@
+[2025-08-27 09:06:59 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:07:02 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.
+   
+   
+   (CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:07:02 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:07:12 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:07:12 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:07:12 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:07:22 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:07:22 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:07:22 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:07:32 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:07:32 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:07:32 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:07:42 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:07:43 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:07:43 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:07:53 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:07:53 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:07:53 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:08:03 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:08:03 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:08:03 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:08:13 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:08:13 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:08:13 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:08:23 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:08:23 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:08:23 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:08:33 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:08:33 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:08:33 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:08:43 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:08:43 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:08:43 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:08:53 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:08:53 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:08:53 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:09:03 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:09:03 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:09:03 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:09:13 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:09:13 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:09:13 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:09:23 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:09:23 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:09:23 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:09:33 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:09:33 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:09:33 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:09:43 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:09:43 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:09:43 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:09:53 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:09:53 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:09:53 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:10:03 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:10:03 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:10:03 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:10:13 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:10:13 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:10:13 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:10:23 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:10:23 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:10:23 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:10:33 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:10:33 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:10:33 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:10:43 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:10:43 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:10:43 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:10:53 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:10:53 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:10:53 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:11:03 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:11:03 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:11:03 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:11:13 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:11:35 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:11:35 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:11:45 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:11:45 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10065): Se ha intentado una operación de socket en un host no accesible.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:11:45 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:11:55 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:14:14 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10053): Se ha anulado una conexión establecida por el software en su equipo host..
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:14:16 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:14:27 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:14:48 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:14:48 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:14:58 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:15:19 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:15:19 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:15:29 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:15:50 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:15:50 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:16:00 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:16:21 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:16:21 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:16:31 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:16:52 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:16:52 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:17:02 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:17:24 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:17:24 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:17:34 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:17:55 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:17:55 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:18:05 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:18:26 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:18:26 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:18:36 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:18:57 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:18:57 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:19:07 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:19:28 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:19:28 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:19:38 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:19:59 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:19:59 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:20:09 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:20:30 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:20:30 INF] [POOL "ConnectFailed"] 190.1.0.13:5100
+[2025-08-27 09:20:40 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-08-27 09:21:01 WRN] Conexión caída 190.1.0.13:5100. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 129
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 95
+[2025-08-27 09:21:01 INF] [POOL "ConnectFailed"] 190.1.0.13:5100

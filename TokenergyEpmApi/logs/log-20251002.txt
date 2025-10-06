@@ -1,0 +1,680 @@
+[2025-10-02 08:39:44 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 08:39:44 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 08:39:44 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 08:39:44 INF] Conectado 190.1.0.13:5100 en 12ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:8381)
+[2025-10-02 08:39:44 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 08:39:59 WRN] Failed to determine the https port for redirect.
+[2025-10-02 08:39:59 INF] Recibido medidor: 14455994948
+[2025-10-02 08:40:01 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-02 08:40:01 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 08:40:01 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 08:40:01 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 08:40:01 ERR] Error inesperado: Destination array was not long enough. Check the destination index, length, and the array's lower bounds. (Parameter 'destinationArray')
+System.ArgumentException: Destination array was not long enough. Check the destination index, length, and the array's lower bounds. (Parameter 'destinationArray')
+   at System.Array.CopyImpl(Array sourceArray, Int32 sourceIndex, Array destinationArray, Int32 destinationIndex, Int32 length, Boolean reliable)
+   at System.Array.Copy(Array sourceArray, Int32 sourceIndex, Array destinationArray, Int32 destinationIndex, Int32 length)
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateMensajeIP(String sMensaje) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 180
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 95
+[2025-10-02 08:44:28 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 08:44:28 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 08:44:28 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 08:44:28 INF] Conectado 190.1.0.13:5100 en 101ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:51811)
+[2025-10-02 08:44:28 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 08:44:42 WRN] Failed to determine the https port for redirect.
+[2025-10-02 08:44:43 INF] Recibido medidor: 14455994948
+[2025-10-02 08:44:43 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-02 08:44:43 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 08:44:43 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 08:44:43 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 08:44:43 INF] [ Header: [ $00$44$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN1~P600727144559949487~N01~N07~N2~N2~H1F4~H5E508C~C1EC ] ]
+[2025-10-02 08:55:28 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 08:55:28 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 08:55:28 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 08:55:28 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:33324)
+[2025-10-02 08:55:28 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 08:55:39 WRN] Failed to determine the https port for redirect.
+[2025-10-02 08:55:39 INF] Recibido medidor: 14455994948
+[2025-10-02 08:55:40 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-02 08:55:41 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 08:55:41 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 08:55:41 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 08:55:41 WRN] Mensaje truncado. Longitud original: 60, Longitud copiada: 55
+[2025-10-02 08:55:41 INF] [ $00$3F$ED$F1$2B$00$FE$ED ] [ SM?VMN1~P600727144559949487~N01~N07~N2~N2~H1F4~H5E5097 ] ]
+[2025-10-02 08:56:29 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 08:56:29 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 08:56:29 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 08:56:29 INF] Conectado 190.1.0.13:5100 en 289ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:3191)
+[2025-10-02 08:56:29 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 08:56:36 WRN] Failed to determine the https port for redirect.
+[2025-10-02 08:56:37 INF] Recibido medidor: 14455994948
+[2025-10-02 08:56:37 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-02 08:56:37 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 08:56:37 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 08:56:37 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 08:56:37 WRN] Mensaje truncado. Longitud original: 60, Longitud copiada: 55
+[2025-10-02 08:56:37 INF] [ Header: [ $00$3F$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN1~P600727144559949487~N01~N07~N2~N2~H1F4~H5E5098 ] ]
+[2025-10-02 08:58:06 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 08:58:06 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 08:58:06 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 08:58:06 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:53683)
+[2025-10-02 08:58:06 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 08:58:37 WRN] Failed to determine the https port for redirect.
+[2025-10-02 08:58:37 INF] Recibido medidor: 14455994948
+[2025-10-02 08:58:37 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-02 08:58:38 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 08:58:38 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 08:58:38 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 08:58:38 WRN] Mensaje truncado. Longitud original: 60, Longitud copiada: 55
+[2025-10-02 08:58:38 INF]  Header: [ $00$3F$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN1~P600727144559949487~N01~N07~N2~N2~H1F4~H5E509A ] 
+[2025-10-02 09:16:26 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 09:16:27 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 09:16:27 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 09:16:27 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:36454)
+[2025-10-02 09:16:27 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 09:16:44 WRN] Failed to determine the https port for redirect.
+[2025-10-02 09:16:45 INF] Recibido medidor: 14455994948
+[2025-10-02 09:16:46 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-02 09:16:46 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 09:16:46 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 09:16:46 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 09:16:46 WRN] Mensaje truncado. Longitud original: 59, Longitud copiada: 55
+[2025-10-02 09:16:46 INF] [ Header: [ $00$40$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN1~P600727144559949487~N01~N07~N2~N2~H1F4~H5E50AC~ ] ]
+[2025-10-02 09:24:50 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 09:24:51 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 09:24:51 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 09:24:51 INF] Conectado 190.1.0.13:5100 en 4ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:55702)
+[2025-10-02 09:24:51 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 09:25:11 WRN] Failed to determine the https port for redirect.
+[2025-10-02 09:25:11 INF] Recibido medidor: 14455994948
+[2025-10-02 09:25:12 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-02 09:25:12 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 09:25:12 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 09:25:12 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 09:25:12 INF] [ Header: [ $00$48$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN1~P600727144559949487~N01~N07~N2~N2~H1F4~H5E50B5~C1EC[$0D]     ] ]
+[2025-10-02 09:35:56 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 09:35:56 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 09:35:56 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 09:35:56 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:64916)
+[2025-10-02 09:35:56 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 09:39:01 WRN] Failed to determine the https port for redirect.
+[2025-10-02 09:39:01 INF] Recibido medidor: 14455994948
+[2025-10-02 09:39:01 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-02 09:39:02 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 09:39:02 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 09:39:02 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 09:39:02 INF] [ Header: [ $00$40$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN1~P600727144559949487~N01~N07~N2~N2~H1F4~H5E50C3[$0D]  ] ]
+[2025-10-02 10:02:52 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 10:02:52 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 10:02:52 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 10:02:52 INF] Conectado 190.1.0.13:5100 en 10ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:23023)
+[2025-10-02 10:02:52 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 10:03:08 WRN] Failed to determine the https port for redirect.
+[2025-10-02 10:03:08 INF] Recibido medidor: 14455994948
+[2025-10-02 10:03:09 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-02 10:03:09 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 10:03:09 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 10:03:09 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 10:03:09 INF] [ Header: [ $00$40$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN3~P600727144559949487~N01~N07~N2~N2~H1F4~H5E50DB[$0D]  ] ]
+[2025-10-02 13:28:31 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 13:28:32 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 13:28:32 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 13:28:32 INF] Conectado 190.1.0.13:5100 en 438ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:29700)
+[2025-10-02 13:28:32 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 13:29:16 WRN] Failed to determine the https port for redirect.
+[2025-10-02 13:29:16 INF] Recibido medidor: 14455994948
+[2025-10-02 13:29:18 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-02 13:29:18 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 13:29:18 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 13:29:18 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 13:29:18 INF] [ Header: [ $00$40$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN3~P600727144559949487~N01~N07~N2~N2~H1F4~H5E51E5[$0D]  ] ]
+[2025-10-02 13:29:18 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 0, Disponibles: 36)
+[2025-10-02 13:29:18 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 13:29:19 INF] Solicitud c4276fd0-9dce-44db-bc16-c7e7cc4e1d30 (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-10-02 13:29:19 INF] TCP >> 181.205.174.162:5104 bytes=114 timeout=8000ms
+[2025-10-02 13:29:19 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 13:29:19 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 13:29:19 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=1 Remote=null Local=null:null Error=null
+[2025-10-02 13:29:19 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=null
+[2025-10-02 13:29:40 ERR] TCP error hacia 181.205.174.162:5104
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 93
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 83
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 282
+[2025-10-02 13:29:40 WRN] Conexión caída 181.205.174.162:5104. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 144
+[2025-10-02 13:29:40 INF] [POOL "ConnectFailed"] 181.205.174.162:5104
+[2025-10-02 13:29:40 INF] [TCP FAILED] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 13:29:40 INF] Respuesta c4276fd0-9dce-44db-bc16-c7e7cc4e1d30 (Global=21, HSM=1) publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-10-02 13:29:40 INF] Contador Global=21 Hsm=1 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-10-02 13:29:40 ERR] Error en la comunicación TCP: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 13:29:41 ERR] Máximo de reintentos alcanzado para 181.205.174.162:5104
+[2025-10-02 13:56:49 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 13:56:49 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 13:56:49 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 13:56:49 INF] Conectado 190.1.0.13:5100 en 69ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:25742)
+[2025-10-02 13:56:49 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 13:56:58 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 13:56:58 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 13:56:58 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 13:56:59 INF] Conectado 190.1.0.13:5100 en 47ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:25751)
+[2025-10-02 13:56:59 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 13:57:22 WRN] Failed to determine the https port for redirect.
+[2025-10-02 13:57:22 INF] Recibido medidor: 14455994948
+[2025-10-02 13:57:24 INF] HSM seleccionado: 94001577 (Ciclo: 0, TranCiclo: 0, Disponibles: 1)
+[2025-10-02 13:57:24 WRN] No se pudo obtener VerSts para SerialHsm: 94001577. Usando valor por defecto: STS6
+[2025-10-02 13:57:24 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 13:57:24 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 13:57:24 INF] Header: [$00$40$ED$F1$2B$00$FE$ED] Mensaje: [SM?VMN3~P600727144559949487~N01~N07~N2~N2~H1F4~H5E5201[$0D] ]
+[2025-10-02 13:57:24 INF] HSM seleccionado: 94001577 (Ciclo: 0, TranCiclo: 0, Disponibles: 1)
+[2025-10-02 13:57:24 WRN] No se pudo obtener VerSts para SerialHsm: 94001577. Usando valor por defecto: STS6
+[2025-10-02 13:57:24 INF] Solicitud 37999570-054e-4693-9516-670261d43a55 (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-10-02 13:57:24 INF] TCP >> 190.1.3.36:5100 bytes=106 timeout=8000ms
+[2025-10-02 13:57:24 INF] [POOL "Connecting"] 190.1.3.36:5100
+[2025-10-02 13:57:24 INF] [POOL "Connecting"] 190.1.3.36:5100
+[2025-10-02 13:57:24 INF] [TCP CONNECTING] 190.1.3.36:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-10-02 13:57:24 INF] [TCP CONNECTING] 190.1.3.36:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-10-02 13:57:26 WRN] Conexión caída 190.1.3.36:5100. Reintentando...
+System.Net.Sockets.SocketException (10061): No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 144
+[2025-10-02 13:57:26 ERR] TCP error hacia 190.1.3.36:5100
+System.Net.Sockets.SocketException (10061): No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 93
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 83
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+[2025-10-02 13:57:26 INF] [POOL "ConnectFailed"] 190.1.3.36:5100
+[2025-10-02 13:57:26 INF] [TCP FAILED] 190.1.3.36:5100 Attempt=2 Remote=null Local=null:null Error=No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+[2025-10-02 13:57:26 INF] Respuesta 37999570-054e-4693-9516-670261d43a55 (Global=22, HSM=1) publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-10-02 13:57:26 INF] Contador Global=22 Hsm=1 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-10-02 13:57:26 ERR] Error en la comunicación TCP: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+[2025-10-02 13:57:27 ERR] Máximo de reintentos alcanzado para 190.1.3.36:5100
+[2025-10-02 14:00:53 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 14:00:53 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 14:00:53 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 14:00:53 INF] Conectado 190.1.0.13:5100 en 10ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:17919)
+[2025-10-02 14:00:53 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 14:18:01 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 14:18:01 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 14:18:01 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 14:18:01 INF] Conectado 190.1.0.13:5100 en 5ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:39607)
+[2025-10-02 14:18:01 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 14:18:57 WRN] Failed to determine the https port for redirect.
+[2025-10-02 14:18:57 INF] Recibido medidor: 14455994948
+[2025-10-02 14:18:57 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 19, Disponibles: 36)
+[2025-10-02 14:18:57 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-02 14:18:57 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 14:18:57 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 14:18:57 INF] Header: [ $00$40$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN3~P600727144559949487~N01~N07~N2~N2~H1F4~H5E5216[$0D] ] ]
+[2025-10-02 14:18:57 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 19, Disponibles: 36)
+[2025-10-02 14:18:57 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-02 14:18:57 INF] Solicitud 2b5271f9-0225-4766-9d99-9db23a590c1a (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-10-02 14:18:57 INF] TCP >> 181.205.174.162:5104 bytes=111 timeout=8000ms
+[2025-10-02 14:18:57 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 14:18:57 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 14:18:57 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=1 Remote=null Local=null:null Error=null
+[2025-10-02 14:18:57 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=null
+[2025-10-02 14:19:18 WRN] Conexión caída 181.205.174.162:5104. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 144
+[2025-10-02 14:19:18 ERR] TCP error hacia 181.205.174.162:5104
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 93
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 83
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+[2025-10-02 14:19:18 INF] [POOL "ConnectFailed"] 181.205.174.162:5104
+[2025-10-02 14:19:18 INF] [TCP FAILED] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 14:19:19 INF] Respuesta 2b5271f9-0225-4766-9d99-9db23a590c1a (Global=23, HSM=20) publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-10-02 14:19:19 INF] Contador Global=23 Hsm=20 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-10-02 14:19:19 ERR] Error en la comunicación TCP: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 14:19:19 ERR] Máximo de reintentos alcanzado para 181.205.174.162:5104
+[2025-10-02 14:19:57 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 14:19:57 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 14:19:57 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 14:19:57 INF] Conectado 190.1.0.13:5100 en 17ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:39638)
+[2025-10-02 14:19:57 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 14:20:06 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 14:20:06 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 14:20:06 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 14:20:06 INF] Conectado 190.1.0.13:5100 en 73ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:39646)
+[2025-10-02 14:20:06 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 14:20:35 WRN] Failed to determine the https port for redirect.
+[2025-10-02 14:20:36 INF] Recibido medidor: 14455994948
+[2025-10-02 14:20:36 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 1, Disponibles: 35)
+[2025-10-02 14:20:36 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 14:20:36 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 14:20:36 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 14:20:36 INF] Header: [ $00$40$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN3~P600727144559949487~N01~N07~N2~N2~H1F4~H5E5218[$0D] ] 
+[2025-10-02 14:20:36 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 1, Disponibles: 35)
+[2025-10-02 14:20:36 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 14:20:37 INF] Solicitud d15d4004-03db-4c81-81c2-1af0843c096d (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-10-02 14:20:37 INF] TCP >> 181.205.174.162:5104 bytes=110 timeout=8000ms
+[2025-10-02 14:20:37 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 14:20:37 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 14:20:37 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=1 Remote=null Local=null:null Error=null
+[2025-10-02 14:20:37 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=null
+[2025-10-02 14:20:58 WRN] Conexión caída 181.205.174.162:5104. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 144
+[2025-10-02 14:20:58 ERR] TCP error hacia 181.205.174.162:5104
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 93
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 83
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+[2025-10-02 14:20:58 INF] [POOL "ConnectFailed"] 181.205.174.162:5104
+[2025-10-02 14:20:58 INF] [TCP FAILED] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 14:20:58 INF] Respuesta d15d4004-03db-4c81-81c2-1af0843c096d (Global=24, HSM=2) publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-10-02 14:20:58 INF] Contador Global=24 Hsm=2 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-10-02 14:20:58 ERR] Error en la comunicación TCP: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 14:20:58 ERR] Máximo de reintentos alcanzado para 181.205.174.162:5104
+[2025-10-02 14:22:16 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 14:22:16 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 14:22:16 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 14:22:16 INF] Conectado 190.1.0.13:5100 en 9ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:39667)
+[2025-10-02 14:22:16 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 14:22:27 WRN] Failed to determine the https port for redirect.
+[2025-10-02 14:22:27 INF] Recibido medidor: 14455994948
+[2025-10-02 14:22:28 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 20, Disponibles: 35)
+[2025-10-02 14:22:28 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-02 14:22:28 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 14:22:28 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 14:22:28 INF] Header: [ $00$40$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN3~P600727144559949487~N01~N07~N2~N2~H1F4~H5E521A[$0D]  ] 
+[2025-10-02 14:22:28 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 20, Disponibles: 35)
+[2025-10-02 14:22:29 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-02 14:22:29 INF] Solicitud da1ec488-cd4b-47ad-b7ac-a253f6781b5c (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-10-02 14:22:29 INF] TCP >> 181.205.174.162:5104 bytes=111 timeout=8000ms
+[2025-10-02 14:22:29 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 14:22:29 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 14:22:29 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=1 Remote=null Local=null:null Error=null
+[2025-10-02 14:22:29 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=null
+[2025-10-02 14:22:50 WRN] Conexión caída 181.205.174.162:5104. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 144
+[2025-10-02 14:22:50 ERR] TCP error hacia 181.205.174.162:5104
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 93
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 83
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+[2025-10-02 14:22:50 INF] [POOL "ConnectFailed"] 181.205.174.162:5104
+[2025-10-02 14:22:50 INF] [TCP FAILED] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 14:22:50 INF] Respuesta da1ec488-cd4b-47ad-b7ac-a253f6781b5c (Global=25, HSM=21) publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-10-02 14:22:50 INF] Contador Global=25 Hsm=21 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-10-02 14:22:50 ERR] Error en la comunicación TCP: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 14:22:50 ERR] Máximo de reintentos alcanzado para 181.205.174.162:5104
+[2025-10-02 14:53:52 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 14:53:52 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 14:53:52 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 14:53:52 INF] Conectado 190.1.0.13:5100 en 5ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:50121)
+[2025-10-02 14:53:52 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 14:54:14 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 14:54:15 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 14:54:15 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 14:54:15 INF] Conectado 190.1.0.13:5100 en 13ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:50136)
+[2025-10-02 14:54:15 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 14:54:30 WRN] Failed to determine the https port for redirect.
+[2025-10-02 14:54:30 INF] Recibido medidor: 14455994948
+[2025-10-02 14:54:31 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 2, Disponibles: 34)
+[2025-10-02 14:54:31 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 14:54:31 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 14:54:31 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 14:54:31 INF] Header: [ $00$3F$ED$F1$2B$00$FE$ED ] Mensaje: [SM?VCN2~P600727542200149946~N1~N7~N2~N0~H64~H5E3F8A~5CCF[$0D] ]
+[2025-10-02 14:54:31 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 2, Disponibles: 34)
+[2025-10-02 14:54:31 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 14:54:31 INF] Solicitud cd2b07d9-6128-4dbf-b56d-a72969df28c0 (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-10-02 14:54:31 INF] TCP >> 181.205.174.162:5104 bytes=110 timeout=8000ms
+[2025-10-02 14:54:31 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 14:54:31 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 14:54:31 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=1 Remote=null Local=null:null Error=null
+[2025-10-02 14:54:31 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=null
+[2025-10-02 14:54:52 WRN] Conexión caída 181.205.174.162:5104. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 144
+[2025-10-02 14:54:52 ERR] TCP error hacia 181.205.174.162:5104
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 93
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 83
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+[2025-10-02 14:54:52 INF] [POOL "ConnectFailed"] 181.205.174.162:5104
+[2025-10-02 14:54:52 INF] [TCP FAILED] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 14:54:52 INF] Respuesta cd2b07d9-6128-4dbf-b56d-a72969df28c0 (Global=26, HSM=3) publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-10-02 14:54:52 INF] Contador Global=26 Hsm=3 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-10-02 14:54:52 ERR] Error en la comunicación TCP: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 14:54:52 ERR] Máximo de reintentos alcanzado para 181.205.174.162:5104
+[2025-10-02 14:58:39 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 14:58:39 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 14:58:39 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 14:58:39 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:20950)
+[2025-10-02 14:58:39 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 14:58:55 WRN] Failed to determine the https port for redirect.
+[2025-10-02 14:58:55 INF] Recibido medidor: 14455994948
+[2025-10-02 14:58:56 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 21, Disponibles: 34)
+[2025-10-02 14:58:56 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-02 14:58:56 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 14:58:56 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 14:58:56 INF] Header: [ $00$40$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN3~P600727144559949487~N01~N07~N2~N2~H1F4~H5E523E[$0D]  ] 
+[2025-10-02 14:58:56 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 21, Disponibles: 34)
+[2025-10-02 14:58:56 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-02 14:58:56 INF] Solicitud 9ac9a91c-185a-4842-b956-ad61599e5872 (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-10-02 14:58:56 INF] TCP >> 181.205.174.162:5104 bytes=111 timeout=8000ms
+[2025-10-02 14:58:56 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 14:58:56 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 14:58:56 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=1 Remote=null Local=null:null Error=null
+[2025-10-02 14:58:56 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=null
+[2025-10-02 14:59:17 WRN] Conexión caída 181.205.174.162:5104. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 144
+[2025-10-02 14:59:17 ERR] TCP error hacia 181.205.174.162:5104
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 93
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 83
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 333
+[2025-10-02 14:59:17 INF] [POOL "ConnectFailed"] 181.205.174.162:5104
+[2025-10-02 14:59:17 INF] [TCP FAILED] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 14:59:17 INF] Respuesta 9ac9a91c-185a-4842-b956-ad61599e5872 (Global=27, HSM=22) publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-10-02 14:59:17 INF] Contador Global=27 Hsm=22 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-10-02 14:59:17 ERR] Error en la comunicación TCP: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 14:59:17 ERR] Máximo de reintentos alcanzado para 181.205.174.162:5104
+[2025-10-02 15:09:15 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 15:09:15 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 15:09:15 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 15:09:15 INF] Conectado 190.1.0.13:5100 en 108ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:11761)
+[2025-10-02 15:09:15 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 15:09:25 WRN] Failed to determine the https port for redirect.
+[2025-10-02 15:09:25 INF] Recibido medidor: 14455994948
+[2025-10-02 15:09:26 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 3, Disponibles: 33)
+[2025-10-02 15:09:26 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 15:09:26 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 15:09:26 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 15:09:26 INF] [ Header: [ $00$48$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN3~P600727144559949487~N01~N07~N2~N2~H1F4~H5E5249~5CCF[$0D]     ] ]
+[2025-10-02 15:09:27 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 3, Disponibles: 33)
+[2025-10-02 15:09:27 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 15:09:27 INF] Solicitud 0e4c6221-0966-4167-8c18-806a933e2196 (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-10-02 15:09:27 INF] TCP >> 181.205.174.162:5104 bytes=122 timeout=8000ms
+[2025-10-02 15:09:27 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 15:09:27 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 15:09:27 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=1 Remote=null Local=null:null Error=null
+[2025-10-02 15:09:27 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=null
+[2025-10-02 15:09:48 ERR] TCP error hacia 181.205.174.162:5104
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 93
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 83
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 327
+[2025-10-02 15:09:48 WRN] Conexión caída 181.205.174.162:5104. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 144
+[2025-10-02 15:09:48 INF] [POOL "ConnectFailed"] 181.205.174.162:5104
+[2025-10-02 15:09:48 INF] [TCP FAILED] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 15:09:48 INF] Respuesta 0e4c6221-0966-4167-8c18-806a933e2196 (Global=28, HSM=4) publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-10-02 15:09:48 INF] Contador Global=28 Hsm=4 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-10-02 15:09:48 ERR] Error en la comunicación TCP: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 15:09:48 ERR] Máximo de reintentos alcanzado para 181.205.174.162:5104
+[2025-10-02 15:12:35 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 15:12:35 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 15:12:35 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 15:12:35 INF] Conectado 190.1.0.13:5100 en 61ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:47685)
+[2025-10-02 15:12:35 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 15:12:41 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 15:12:41 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 15:12:41 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 15:12:41 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:50795)
+[2025-10-02 15:12:41 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 15:12:58 WRN] Failed to determine the https port for redirect.
+[2025-10-02 15:12:58 INF] Recibido medidor: 14455994948
+[2025-10-02 15:12:59 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 22, Disponibles: 33)
+[2025-10-02 15:12:59 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-02 15:12:59 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 15:12:59 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 15:12:59 INF] [ Header: [ $00$48$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN3~P600727144559949487~N1~N7~N2~N2~H1F4~H5E524C~5CCF[$0D]       ] ]
+[2025-10-02 15:12:59 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 22, Disponibles: 33)
+[2025-10-02 15:12:59 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-02 15:12:59 INF] Solicitud 87552e73-c248-484d-ba1e-0ce46131afd5 (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-10-02 15:12:59 INF] TCP >> 181.205.174.162:5104 bytes=122 timeout=8000ms
+[2025-10-02 15:12:59 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 15:12:59 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 15:12:59 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=1 Remote=null Local=null:null Error=null
+[2025-10-02 15:12:59 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=null
+[2025-10-02 15:13:20 WRN] Conexión caída 181.205.174.162:5104. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 144
+[2025-10-02 15:13:20 ERR] TCP error hacia 181.205.174.162:5104
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 93
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 83
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 327
+[2025-10-02 15:13:20 INF] [POOL "ConnectFailed"] 181.205.174.162:5104
+[2025-10-02 15:13:20 INF] [TCP FAILED] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 15:13:20 INF] Respuesta 87552e73-c248-484d-ba1e-0ce46131afd5 (Global=29, HSM=23) publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-10-02 15:13:20 INF] Contador Global=29 Hsm=23 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-10-02 15:13:20 ERR] Error en la comunicación TCP: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 15:13:20 ERR] Máximo de reintentos alcanzado para 181.205.174.162:5104
+[2025-10-02 15:25:32 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 15:25:32 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 15:25:32 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 15:25:32 INF] Conectado 190.1.0.13:5100 en 14ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:17273)
+[2025-10-02 15:25:32 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 15:25:37 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 15:25:38 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 15:25:38 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 15:25:38 INF] Conectado 190.1.0.13:5100 en 58ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:17281)
+[2025-10-02 15:25:38 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 15:25:49 WRN] Failed to determine the https port for redirect.
+[2025-10-02 15:25:50 INF] Recibido medidor: 14455994948
+[2025-10-02 15:25:50 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 4, Disponibles: 32)
+[2025-10-02 15:25:50 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 15:25:50 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 15:25:50 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 15:25:50 INF] [ Header: [ $00$48$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN3~P600727144559949487~N1~N7~N2~N2~H1F4~H5E5259~1F36[$0D]       ] ]
+[2025-10-02 15:25:50 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 4, Disponibles: 32)
+[2025-10-02 15:25:50 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 15:25:50 INF] Solicitud 98e5bb48-4f24-4bc7-aec5-b6af90ac2291 (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-10-02 15:25:50 INF] TCP >> 181.205.174.162:5104 bytes=122 timeout=8000ms
+[2025-10-02 15:25:50 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 15:25:50 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 15:25:50 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=1 Remote=null Local=null:null Error=null
+[2025-10-02 15:25:50 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=null
+[2025-10-02 15:26:11 WRN] Conexión caída 181.205.174.162:5104. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 144
+[2025-10-02 15:26:11 ERR] TCP error hacia 181.205.174.162:5104
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 93
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 83
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 327
+[2025-10-02 15:26:11 INF] [POOL "ConnectFailed"] 181.205.174.162:5104
+[2025-10-02 15:26:11 INF] [TCP FAILED] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 15:26:11 INF] Respuesta 98e5bb48-4f24-4bc7-aec5-b6af90ac2291 (Global=30, HSM=5) publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-10-02 15:26:11 INF] Contador Global=30 Hsm=5 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-10-02 15:26:11 ERR] Error en la comunicación TCP: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 15:26:12 ERR] Máximo de reintentos alcanzado para 181.205.174.162:5104
+[2025-10-02 15:29:38 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 15:29:38 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 15:29:38 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 15:29:38 INF] Conectado 190.1.0.13:5100 en 11ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:28587)
+[2025-10-02 15:29:38 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 15:29:45 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 15:29:45 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 15:29:45 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 15:29:45 INF] Conectado 190.1.0.13:5100 en 323ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:6807)
+[2025-10-02 15:29:45 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 15:29:59 WRN] Failed to determine the https port for redirect.
+[2025-10-02 15:30:00 INF] Recibido medidor: 14455994948
+[2025-10-02 15:30:00 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 23, Disponibles: 32)
+[2025-10-02 15:30:00 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-02 15:30:00 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 15:30:00 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 15:30:00 INF] [ Header: [ $00$48$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN3~P600727144559949487~N1~N7~N2~N2~H1F4~H5E525E~FE37[$0D]       ] ]
+[2025-10-02 15:30:00 INF] HSM seleccionado: 89054218 (Ciclo: 1, TranCiclo: 23, Disponibles: 32)
+[2025-10-02 15:30:00 WRN] No se pudo obtener VerSts para SerialHsm: 89054218. Usando valor por defecto: STS6
+[2025-10-02 15:30:00 INF] Solicitud b136d929-5861-4965-a2a6-61f532017ee4 (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-10-02 15:30:00 INF] TCP >> 181.205.174.162:5104 bytes=122 timeout=8000ms
+[2025-10-02 15:30:00 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 15:30:00 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 15:30:00 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=1 Remote=null Local=null:null Error=null
+[2025-10-02 15:30:00 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=null
+[2025-10-02 15:30:21 WRN] Conexión caída 181.205.174.162:5104. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 144
+[2025-10-02 15:30:21 ERR] TCP error hacia 181.205.174.162:5104
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 93
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 83
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 327
+[2025-10-02 15:30:21 INF] [POOL "ConnectFailed"] 181.205.174.162:5104
+[2025-10-02 15:30:21 INF] [TCP FAILED] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 15:30:21 INF] Respuesta b136d929-5861-4965-a2a6-61f532017ee4 (Global=31, HSM=24) publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-10-02 15:30:21 INF] Contador Global=31 Hsm=24 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-10-02 15:30:21 ERR] Error en la comunicación TCP: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 15:30:22 ERR] Máximo de reintentos alcanzado para 181.205.174.162:5104
+[2025-10-02 15:31:50 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-10-02 15:31:50 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-10-02 15:31:50 INF] AutoConnect -> 190.1.0.13:5100
+[2025-10-02 15:31:50 INF] Conectado 190.1.0.13:5100 en 5ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:50723)
+[2025-10-02 15:31:50 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-10-02 15:32:02 WRN] Failed to determine the https port for redirect.
+[2025-10-02 15:32:02 INF] Recibido medidor: 14455994948
+[2025-10-02 15:32:02 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 5, Disponibles: 31)
+[2025-10-02 15:32:02 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 15:32:03 INF] Procesando serial: '14455994948' (Longitud: 11)
+[2025-10-02 15:32:03 INF] MeterPan generado (11->18): 600727144559949487
+[2025-10-02 15:32:03 INF]  Header: [ $00$48$ED$F1$2B$00$FE$ED ] Mensaje: [ SM?VMN3~P600727144559949487~N1~N7~N2~N2~H1F4~H5E5260~E9F6[$0D]       ]
+[2025-10-02 15:32:03 INF] HSM seleccionado: 89053919 (Ciclo: 0, TranCiclo: 5, Disponibles: 31)
+[2025-10-02 15:32:03 WRN] No se pudo obtener VerSts para SerialHsm: 89053919. Usando valor por defecto: STS6
+[2025-10-02 15:32:03 INF] Solicitud e5773a1f-7fe3-433a-9716-f9cbad117fe1 (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-10-02 15:32:03 INF] TCP >> 181.205.174.162:5104 bytes=119 timeout=8000ms
+[2025-10-02 15:32:03 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 15:32:03 INF] [POOL "Connecting"] 181.205.174.162:5104
+[2025-10-02 15:32:03 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=1 Remote=null Local=null:null Error=null
+[2025-10-02 15:32:03 INF] [TCP CONNECTING] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=null
+[2025-10-02 15:32:24 WRN] Conexión caída 181.205.174.162:5104. Reintentando...
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.RunLoopAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 144
+[2025-10-02 15:32:24 ERR] TCP error hacia 181.205.174.162:5104
+System.Net.Sockets.SocketException (10060): Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
+   at TokenergyEpmApi.Utils.TcpConnector.EnsureConnectedAsync(CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 187
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 93
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 83
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 327
+[2025-10-02 15:32:24 INF] [POOL "ConnectFailed"] 181.205.174.162:5104
+[2025-10-02 15:32:24 INF] [TCP FAILED] 181.205.174.162:5104 Attempt=2 Remote=null Local=null:null Error=Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 15:32:24 INF] Respuesta e5773a1f-7fe3-433a-9716-f9cbad117fe1 (Global=32, HSM=6) publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-10-02 15:32:24 INF] Contador Global=32 Hsm=6 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-10-02 15:32:24 ERR] Error en la comunicación TCP: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+[2025-10-02 15:32:24 ERR] Máximo de reintentos alcanzado para 181.205.174.162:5104

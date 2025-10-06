@@ -1,0 +1,568 @@
+[2025-09-01 10:17:47 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 10:17:47 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 10:17:48 INF] Conectado 190.1.0.13:5100 en 17ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:4814)
+[2025-09-01 10:17:48 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 10:24:52 WRN] Failed to determine the https port for redirect.
+[2025-09-01 10:49:31 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 10:49:31 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 10:49:31 INF] Conectado 190.1.0.13:5100 en 19ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:55278)
+[2025-09-01 10:49:31 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 13:44:14 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 13:44:14 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 13:44:14 INF] Conectado 190.1.0.13:5100 en 15ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:36492)
+[2025-09-01 13:44:14 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 13:44:58 WRN] Failed to determine the https port for redirect.
+[2025-09-01 13:44:58 INF] Iniciando generación de token para Medidor: MED1234567
+[2025-09-01 13:44:59 INF] TID obtenido para el medidor MED1234567: 6136664
+[2025-09-01 13:44:59 INF] Registrando solicitud...
+[2025-09-01 13:44:59 INF] Solicitud registrada con ID: 95, CodError: 00000, Msg: OK
+[2025-09-01 13:44:59 INF] LegacyMode activo, llamando TokEnergyGpAsync...
+[2025-09-01 13:45:02 INF] Respuesta TokEnergyGpAsync -> PIN: 
+[2025-09-01 13:45:02 INF] Registrando respuesta...
+[2025-09-01 13:58:36 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 13:58:36 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 13:58:36 INF] Conectado 190.1.0.13:5100 en 15ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:27852)
+[2025-09-01 13:58:36 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 14:00:41 WRN] Failed to determine the https port for redirect.
+[2025-09-01 14:00:41 INF] Solicitud de generación de token recibida: {"Nit":"900123456","Proyecto":"PROY001","Funcionario":"FUNC123","Serial":"MED1234567","Clase":"ELECTRICIDAD","SubClase":"PREPAGO","Valor":"50000","Descripcion":"Recarga de prueba","$type":"GenerateTokenRequest"}
+[2025-09-01 14:00:41 INF] PIN generado: 4567
+[2025-09-01 14:00:41 INF] Caja/HSM: Caja Desconocida, IP: N/A, Puerto: 190.1.0.13
+[2025-09-01 14:28:32 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 14:28:32 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 14:28:32 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:32671)
+[2025-09-01 14:28:32 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 14:28:47 WRN] Failed to determine the https port for redirect.
+[2025-09-01 14:28:47 ERR] An unhandled exception has occurred while executing the request.
+System.NotSupportedException: JsonTypeInfo metadata for type '<>f__AnonymousType1`3[System.String,System.DateTime,System.String]' was not provided by TypeInfoResolver of type '[TokenergyEpmApi.Utils.AppJsonContext]'. If using source generation, ensure that all root types passed to the serializer have been annotated with 'JsonSerializableAttribute', along with any types that might be serialized polymorphically.
+   at System.Text.Json.ThrowHelper.ThrowNotSupportedException_NoMetadataForType(Type type, IJsonTypeInfoResolver resolver)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfo(Type type)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter.WriteResponseBodyAsync(OutputFormatterWriteContext context, Encoding selectedEncoding)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-09-01 14:29:13 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 14:29:13 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 14:29:13 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:32690)
+[2025-09-01 14:29:13 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 14:29:39 WRN] Failed to determine the https port for redirect.
+[2025-09-01 14:29:39 INF] 🚀 [TOKEN REQUEST] NIT: 900123456, Serial: MED1234567, Valor: 50000, Clase: ELECTRICIDAD
+[2025-09-01 14:29:39 INF] Solicitud de generación de token recibida: {"Nit":"900123456","Proyecto":"PROY001","Funcionario":"FUNC123","Serial":"MED1234567","Clase":"ELECTRICIDAD","SubClase":"PREPAGO","Valor":"50000","Descripcion":"Recarga de prueba","$type":"GenerateTokenRequest"}
+[2025-09-01 14:29:39 INF] Caja HSM seleccionada: 89052003 en 131.0.136.90:5100 - Disponibles: 36, Ciclo: 0, Valor: 50000, NIT: 900123456, TipoTx: RECARGA
+[2025-09-01 14:29:39 INF] TCP >> 131.0.136.90:5100 bytes=45 timeout=8000ms
+[2025-09-01 14:29:39 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 14:29:39 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 14:29:39 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-01 14:29:39 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-09-01 14:29:39 INF] Conectado 131.0.136.90:5100 en 15ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:32711)
+[2025-09-01 14:29:39 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 14:29:39 INF] Conectado 131.0.136.90:5100 en 15ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:32712)
+[2025-09-01 14:29:39 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:32711 Error=null
+[2025-09-01 14:29:39 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 14:29:39 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:32712 Error=null
+[2025-09-01 14:29:39 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=272ms
+[2025-09-01 14:29:39 ERR] Error generando token
+System.Exception: Error HSM: Sin respuesta
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 285
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 65
+[2025-09-01 14:29:39 ERR] ❌ [TOKEN ERROR] Código: -1, Mensaje: Error: Error HSM: Sin respuesta
+[2025-09-01 14:30:29 INF] 🚀 [TOKEN REQUEST] NIT: 900123456, Serial: MED1234567, Valor: 50000, Clase: ELECTRICIDAD
+[2025-09-01 14:30:29 INF] Solicitud de generación de token recibida: {"Nit":"900123456","Proyecto":"PROY001","Funcionario":"FUNC123","Serial":"MED1234567","Clase":"ELECTRICIDAD","SubClase":"PREPAGO","Valor":"50000","Descripcion":"Recarga de prueba","$type":"GenerateTokenRequest"}
+[2025-09-01 14:30:29 INF] Caja HSM seleccionada: 89052003 en 131.0.136.90:5100 - Disponibles: 36, Ciclo: 0, Valor: 50000, NIT: 900123456, TipoTx: RECARGA
+[2025-09-01 14:30:30 INF] TCP >> 131.0.136.90:5100 bytes=45 timeout=8000ms
+[2025-09-01 14:30:30 INF] [POOL "Disconnected"] 131.0.136.90:5100
+[2025-09-01 14:30:30 INF] [TCP DISCONNECTED] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-01 14:30:30 ERR] TCP error hacia 131.0.136.90:5100
+System.IO.IOException: Unable to write data to the transport connection: Se ha anulado una conexión establecida por el software en su equipo host...
+ ---> System.Net.Sockets.SocketException (10053): Se ha anulado una conexión establecida por el software en su equipo host..
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.CreateException(SocketError error, Boolean forAsyncThrow)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.SendAsyncForNetworkStream(Socket socket, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.SendAsyncForNetworkStream(ReadOnlyMemory`1 buffer, SocketFlags socketFlags, CancellationToken cancellationToken)
+   at System.Net.Sockets.NetworkStream.WriteAsync(ReadOnlyMemory`1 buffer, CancellationToken cancellationToken)
+   at TokenergyEpmApi.Services.Domain.CommsService.<>c__DisplayClass8_1.<<SendAsync>b__0>d.MoveNext() in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 148
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.CommsService.<>c__DisplayClass8_1.<SendAsync>b__0(NetworkStream stream, CancellationToken ctoken)
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 77
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct)
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 69
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 144
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct)
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 265
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct)
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 65
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct)
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Controllers\TokenController.cs:line 46
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)
+   at System.Linq.Expressions.Interpreter.MethodInfoCallInstruction.Run(InterpretedFrame frame)
+   at System.Linq.Expressions.Interpreter.Interpreter.Run(InterpretedFrame frame)
+   at System.Linq.Expressions.Interpreter.LightLambda.Run(Object[] arguments)
+   at System.Dynamic.Utils.DelegateHelpers.FuncThunk2[T1,T2,TReturn](Func`2 handler, T1 t1, T2 t2)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeAsync()
+   at Microsoft.AspNetCore.Mvc.Routing.ControllerRequestDelegateFactory.<>c__DisplayClass12_0.<CreateRequestDelegate>b__0(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.<>c__DisplayClass8_0`1.<ReflectionFallback>b__0(T middleware, HttpContext context, IServiceProvider serviceProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HostFiltering.HostFilteringMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequestsAsync[TContext](IHttpApplication`1 application)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequestsAsync[TContext](IHttpApplication`1 application)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.HttpConnection.ProcessRequestsAsync[TContext](IHttpApplication`1 httpApplication)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.HttpConnection.ProcessRequestsAsync[TContext](IHttpApplication`1 httpApplication)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.HttpConnectionMiddleware`1.OnConnectionAsync(ConnectionContext connectionContext)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.KestrelConnection`1.ExecuteAsync()
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.KestrelConnection`1.ExecuteAsync()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.KestrelConnection`1.System.Threading.IThreadPoolWorkItem.Execute()
+   at System.Threading.ThreadPoolWorkQueue.Dispatch()
+   at System.Threading.PortableThreadPool.WorkerThread.WorkerThreadStart()
+--- End of stack trace from previous location ---
+
+   --- End of inner exception stack trace ---
+   at TokenergyEpmApi.Services.Domain.CommsService.<>c__DisplayClass8_1.<<SendAsync>b__0>d.MoveNext() in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 148
+--- End of stack trace from previous location ---
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 77
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 69
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 144
+[2025-09-01 14:30:30 ERR] Error generando token
+System.Exception: Error HSM: Unable to write data to the transport connection: Se ha anulado una conexión establecida por el software en su equipo host...
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 285
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 65
+[2025-09-01 14:30:30 ERR] ❌ [TOKEN ERROR] Código: -1, Mensaje: Error: Error HSM: Unable to write data to the transport connection: Se ha anulado una conexión establecida por el software en su equipo host...
+[2025-09-01 14:30:30 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 14:30:30 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=3 Remote=null Local=null:null Error=null
+[2025-09-01 14:30:30 INF] Conectado 131.0.136.90:5100 en 22ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:32741)
+[2025-09-01 14:30:30 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 14:30:30 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=3 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:32741 Error=null
+[2025-09-01 14:37:57 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 14:37:57 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 14:37:57 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:61384)
+[2025-09-01 14:37:57 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 14:38:45 WRN] Failed to determine the https port for redirect.
+[2025-09-01 14:38:45 INF] 🚀 [TOKEN REQUEST] NIT: 900123456, Serial: MED1234567, Valor: 50000, Clase: ELECTRICIDAD
+[2025-09-01 14:38:45 INF] Solicitud de generación de token recibida: {"Nit":"900123456","Proyecto":"PROY001","Funcionario":"FUNC123","Serial":"MED1234567","Clase":"ELECTRICIDAD","SubClase":"PREPAGO","Valor":"50000","Descripcion":"Recarga de prueba","$type":"GenerateTokenRequest"}
+[2025-09-01 14:38:45 INF] Caja HSM seleccionada: 89052003 en 131.0.136.90:5100 - Disponibles: 36, Ciclo: 0, Valor: 50000, NIT: 900123456, TipoTx: RECARGA
+[2025-09-01 14:38:45 INF] TCP >> 131.0.136.90:5100 bytes=45 timeout=8000ms
+[2025-09-01 14:38:45 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 14:38:45 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 14:38:45 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-09-01 14:38:45 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-01 14:38:45 INF] Conectado 131.0.136.90:5100 en 16ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:61402)
+[2025-09-01 14:38:45 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 14:38:45 INF] Conectado 131.0.136.90:5100 en 19ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:61403)
+[2025-09-01 14:38:45 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:61402 Error=null
+[2025-09-01 14:38:45 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 14:38:45 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:61403 Error=null
+[2025-09-01 14:38:45 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=265ms
+[2025-09-01 14:38:45 ERR] Error generando token
+System.Exception: Error HSM: Sin respuesta
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 285
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 65
+[2025-09-01 14:38:45 ERR] ❌ [TOKEN ERROR] Código: -1, Mensaje: Error: Error HSM: Sin respuesta
+[2025-09-01 14:45:00 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 14:45:00 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 14:45:01 INF] Conectado 190.1.0.13:5100 en 9ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:19493)
+[2025-09-01 14:45:01 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 14:45:17 WRN] Failed to determine the https port for redirect.
+[2025-09-01 14:45:18 INF] [TOKEN REQUEST] NIT: 900123456, Serial: MED1234567, Valor: 40000, Clase: ELECTRICIDAD
+[2025-09-01 14:45:18 INF] Solicitud de generación de token recibida: {"Nit":"900123456","Proyecto":"PROY001","Funcionario":"FUNC123","Serial":"MED1234567","Clase":"ELECTRICIDAD","SubClase":"PREPAGO","Valor":"40000","Descripcion":"Recarga de prueba","$type":"GenerateTokenRequest"}
+[2025-09-01 14:45:18 INF] Caja HSM seleccionada: 89052003 en 131.0.136.90:5100 - Disponibles: 36, Ciclo: 0, Valor: 40000, NIT: 900123456, TipoTx: RECARGA
+[2025-09-01 14:45:18 INF] TCP >> 131.0.136.90:5100 bytes=45 timeout=8000ms
+[2025-09-01 14:45:18 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 14:45:18 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 14:45:18 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-09-01 14:45:18 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-01 14:45:18 INF] Conectado 131.0.136.90:5100 en 15ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:31732)
+[2025-09-01 14:45:18 INF] Conectado 131.0.136.90:5100 en 18ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:31733)
+[2025-09-01 14:45:18 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 14:45:18 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 14:45:18 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:31732 Error=null
+[2025-09-01 14:45:18 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:31733 Error=null
+[2025-09-01 14:45:18 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=284ms
+[2025-09-01 14:45:18 ERR] Error generando token
+System.Exception: Error HSM: Sin respuesta
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 285
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 65
+[2025-09-01 14:45:18 ERR] [TOKEN ERROR] Código: -1, Mensaje: Error: Error HSM: Sin respuesta
+[2025-09-01 15:57:25 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 15:57:25 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 15:57:25 INF] Conectado 190.1.0.13:5100 en 10ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:40917)
+[2025-09-01 15:57:25 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 15:58:12 WRN] Failed to determine the https port for redirect.
+[2025-09-01 15:58:12 INF] [TOKEN REQUEST] NIT: 900123456, Serial: MED1234567, Valor: 50000, Clase: ELECTRICIDAD
+[2025-09-01 15:58:12 INF] Solicitud de generación de token recibida: {"Nit":"900123456","Proyecto":"PROY001","Funcionario":"FUNC123","Serial":"MED1234567","Clase":"ELECTRICIDAD","SubClase":"PREPAGO","Valor":"50000","Descripcion":"Recarga de prueba","$type":"GenerateTokenRequest"}
+[2025-09-01 15:58:12 INF] Caja HSM seleccionada: 89052003 en 131.0.136.90:5100 - Disponibles: 36, Ciclo: 0, Valor: 50000, NIT: 900123456, TipoTx: RECARGA
+[2025-09-01 15:58:12 INF] TCP >> 131.0.136.90:5100 bytes=45 timeout=8000ms
+[2025-09-01 15:58:12 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 15:58:12 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 15:58:12 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-09-01 15:58:12 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-01 15:58:12 INF] Conectado 131.0.136.90:5100 en 21ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:3283)
+[2025-09-01 15:58:12 INF] Conectado 131.0.136.90:5100 en 20ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:3284)
+[2025-09-01 15:58:12 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 15:58:12 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 15:58:12 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:3283 Error=null
+[2025-09-01 15:58:12 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:3284 Error=null
+[2025-09-01 15:58:12 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=296ms
+[2025-09-01 15:58:12 ERR] Error generando token
+System.Exception: Error HSM: Sin respuesta
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 285
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 65
+[2025-09-01 15:58:12 ERR] [TOKEN ERROR] Código: -1, Mensaje: Error: Error HSM: Sin respuesta
+[2025-09-01 15:58:26 INF] [TOKEN REQUEST] NIT: 900123456, Serial: MED1234567, Valor: 50000, Clase: ELECTRICIDAD
+[2025-09-01 15:58:26 INF] Solicitud de generación de token recibida: {"Nit":"900123456","Proyecto":"PROY001","Funcionario":"FUNC123","Serial":"MED1234567","Clase":"ELECTRICIDAD","SubClase":"PREPAGO","Valor":"50000","Descripcion":"Recarga de prueba","$type":"GenerateTokenRequest"}
+[2025-09-01 15:58:26 INF] Caja HSM seleccionada: 89052003 en 131.0.136.90:5100 - Disponibles: 36, Ciclo: 0, Valor: 50000, NIT: 900123456, TipoTx: RECARGA
+[2025-09-01 15:58:26 INF] TCP >> 131.0.136.90:5100 bytes=45 timeout=8000ms
+[2025-09-01 15:58:26 INF] [POOL "Disconnected"] 131.0.136.90:5100
+[2025-09-01 15:58:26 INF] [TCP DISCONNECTED] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-01 15:58:26 ERR] TCP error hacia 131.0.136.90:5100
+System.IO.IOException: Unable to write data to the transport connection: Se ha anulado una conexión establecida por el software en su equipo host...
+ ---> System.Net.Sockets.SocketException (10053): Se ha anulado una conexión establecida por el software en su equipo host..
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.CreateException(SocketError error, Boolean forAsyncThrow)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.SendAsyncForNetworkStream(Socket socket, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.SendAsyncForNetworkStream(ReadOnlyMemory`1 buffer, SocketFlags socketFlags, CancellationToken cancellationToken)
+   at System.Net.Sockets.NetworkStream.WriteAsync(ReadOnlyMemory`1 buffer, CancellationToken cancellationToken)
+   at TokenergyEpmApi.Services.Domain.CommsService.<>c__DisplayClass8_1.<<SendAsync>b__0>d.MoveNext() in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 148
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.CommsService.<>c__DisplayClass8_1.<SendAsync>b__0(NetworkStream stream, CancellationToken ctoken)
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 77
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct)
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 69
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 144
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct)
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 265
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct)
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 65
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct)
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Controllers\TokenController.cs:line 46
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)
+   at System.Linq.Expressions.Interpreter.MethodInfoCallInstruction.Run(InterpretedFrame frame)
+   at System.Linq.Expressions.Interpreter.Interpreter.Run(InterpretedFrame frame)
+   at System.Linq.Expressions.Interpreter.LightLambda.Run(Object[] arguments)
+   at System.Dynamic.Utils.DelegateHelpers.FuncThunk2[T1,T2,TReturn](Func`2 handler, T1 t1, T2 t2)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeAsync()
+   at Microsoft.AspNetCore.Mvc.Routing.ControllerRequestDelegateFactory.<>c__DisplayClass12_0.<CreateRequestDelegate>b__0(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.<>c__DisplayClass8_0`1.<ReflectionFallback>b__0(T middleware, HttpContext context, IServiceProvider serviceProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HostFiltering.HostFilteringMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1.ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1.MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1.ExecuteFromThreadPool(Thread threadPoolThread)
+   at System.Threading.ThreadPoolWorkQueue.Dispatch()
+   at System.Threading.PortableThreadPool.WorkerThread.WorkerThreadStart()
+--- End of stack trace from previous location ---
+
+   --- End of inner exception stack trace ---
+   at TokenergyEpmApi.Services.Domain.CommsService.<>c__DisplayClass8_1.<<SendAsync>b__0>d.MoveNext() in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 148
+--- End of stack trace from previous location ---
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 77
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 69
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 144
+[2025-09-01 15:58:27 ERR] Error generando token
+System.Exception: Error HSM: Unable to write data to the transport connection: Se ha anulado una conexión establecida por el software en su equipo host...
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 285
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 65
+[2025-09-01 15:58:27 ERR] [TOKEN ERROR] Código: -1, Mensaje: Error: Error HSM: Unable to write data to the transport connection: Se ha anulado una conexión establecida por el software en su equipo host...
+[2025-09-01 15:58:27 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 15:58:27 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=3 Remote=null Local=null:null Error=null
+[2025-09-01 15:58:27 INF] Conectado 131.0.136.90:5100 en 23ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:3286)
+[2025-09-01 15:58:27 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 15:58:27 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=3 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:3286 Error=null
+[2025-09-01 15:59:20 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 15:59:20 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 15:59:20 INF] Conectado 190.1.0.13:5100 en 11ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:3291)
+[2025-09-01 15:59:20 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 15:59:41 WRN] Failed to determine the https port for redirect.
+[2025-09-01 15:59:41 INF] [TOKEN REQUEST] NIT: 900123456, Serial: MED1234567, Valor: 50000, Clase: ELECTRICIDAD
+[2025-09-01 15:59:41 INF] Solicitud de generación de token recibida: {"Nit":"900123456","Proyecto":"PROY001","Funcionario":"FUNC123","Serial":"MED1234567","Clase":"ELECTRICIDAD","SubClase":"PREPAGO","Valor":"50000","Descripcion":"Recarga de prueba","$type":"GenerateTokenRequest"}
+[2025-09-01 15:59:41 INF] Caja HSM seleccionada: 89052003 en 131.0.136.90:5100 - Disponibles: 36, Ciclo: 0, Valor: 50000, NIT: 900123456, TipoTx: RECARGA
+[2025-09-01 15:59:41 INF] TCP >> 131.0.136.90:5100 bytes=45 timeout=8000ms
+[2025-09-01 15:59:41 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 15:59:41 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 15:59:41 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-09-01 15:59:41 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-01 15:59:41 INF] Conectado 131.0.136.90:5100 en 17ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:3297)
+[2025-09-01 15:59:41 INF] Conectado 131.0.136.90:5100 en 16ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:3298)
+[2025-09-01 15:59:41 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 15:59:41 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 15:59:41 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:3297 Error=null
+[2025-09-01 15:59:41 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:3298 Error=null
+[2025-09-01 15:59:42 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=278ms
+[2025-09-01 15:59:42 ERR] Error generando token
+System.Exception: Error HSM: Sin respuesta
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 285
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 65
+[2025-09-01 15:59:42 ERR] [TOKEN ERROR] Código: -1, Mensaje: Error: Error HSM: Sin respuesta
+[2025-09-01 16:00:11 INF] [TOKEN REQUEST] NIT: 900123456, Serial: MED1234567, Valor: 50000, Clase: ELECTRICIDAD
+[2025-09-01 16:00:11 INF] Solicitud de generación de token recibida: {"Nit":"900123456","Proyecto":"PROY001","Funcionario":"FUNC123","Serial":"MED1234567","Clase":"ELECTRICIDAD","SubClase":"PREPAGO","Valor":"50000","Descripcion":"Recarga de prueba","$type":"GenerateTokenRequest"}
+[2025-09-01 16:00:11 INF] Caja HSM seleccionada: 89052003 en 131.0.136.90:5100 - Disponibles: 36, Ciclo: 0, Valor: 50000, NIT: 900123456, TipoTx: RECARGA
+[2025-09-01 16:00:11 INF] TCP >> 131.0.136.90:5100 bytes=45 timeout=8000ms
+[2025-09-01 16:00:11 INF] [POOL "Disconnected"] 131.0.136.90:5100
+[2025-09-01 16:00:11 INF] [TCP DISCONNECTED] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-01 16:00:11 ERR] TCP error hacia 131.0.136.90:5100
+System.IO.IOException: Unable to write data to the transport connection: Se ha anulado una conexión establecida por el software en su equipo host...
+ ---> System.Net.Sockets.SocketException (10053): Se ha anulado una conexión establecida por el software en su equipo host..
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.CreateException(SocketError error, Boolean forAsyncThrow)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.SendAsyncForNetworkStream(Socket socket, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.SendAsyncForNetworkStream(ReadOnlyMemory`1 buffer, SocketFlags socketFlags, CancellationToken cancellationToken)
+   at System.Net.Sockets.NetworkStream.WriteAsync(ReadOnlyMemory`1 buffer, CancellationToken cancellationToken)
+   at TokenergyEpmApi.Services.Domain.CommsService.<>c__DisplayClass8_1.<<SendAsync>b__0>d.MoveNext() in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 148
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.CommsService.<>c__DisplayClass8_1.<SendAsync>b__0(NetworkStream stream, CancellationToken ctoken)
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 77
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct)
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 69
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 144
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct)
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 265
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct)
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 65
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct)
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Controllers\TokenController.cs:line 46
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)
+   at System.Linq.Expressions.Interpreter.MethodInfoCallInstruction.Run(InterpretedFrame frame)
+   at System.Linq.Expressions.Interpreter.Interpreter.Run(InterpretedFrame frame)
+   at System.Linq.Expressions.Interpreter.LightLambda.Run(Object[] arguments)
+   at System.Dynamic.Utils.DelegateHelpers.FuncThunk2[T1,T2,TReturn](Func`2 handler, T1 t1, T2 t2)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeAsync()
+   at Microsoft.AspNetCore.Mvc.Routing.ControllerRequestDelegateFactory.<>c__DisplayClass12_0.<CreateRequestDelegate>b__0(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.<>c__DisplayClass8_0`1.<ReflectionFallback>b__0(T middleware, HttpContext context, IServiceProvider serviceProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HostFiltering.HostFilteringMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1.ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1.MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1.ExecuteFromThreadPool(Thread threadPoolThread)
+   at System.Threading.ThreadPoolWorkQueue.Dispatch()
+   at System.Threading.PortableThreadPool.WorkerThread.WorkerThreadStart()
+--- End of stack trace from previous location ---
+
+   --- End of inner exception stack trace ---
+   at TokenergyEpmApi.Services.Domain.CommsService.<>c__DisplayClass8_1.<<SendAsync>b__0>d.MoveNext() in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 148
+--- End of stack trace from previous location ---
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Utils\TcpConnector.cs:line 77
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TcpConnectionPool.cs:line 69
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\CommsService.cs:line 144
+[2025-09-01 16:00:11 ERR] Error generando token
+System.Exception: Error HSM: Unable to write data to the transport connection: Se ha anulado una conexión establecida por el software en su equipo host...
+   at TokenergyEpmApi.Services.Domain.TokenService.CallHsmServiceAsync(GenerateTokenRequest req, BoxStatusDto selectedBox, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 285
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 65
+[2025-09-01 16:00:11 ERR] [TOKEN ERROR] Código: -1, Mensaje: Error: Error HSM: Unable to write data to the transport connection: Se ha anulado una conexión establecida por el software en su equipo host...
+[2025-09-01 16:00:12 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 16:00:12 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=3 Remote=null Local=null:null Error=null
+[2025-09-01 16:00:12 INF] Conectado 131.0.136.90:5100 en 17ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:3303)
+[2025-09-01 16:00:12 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 16:00:12 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=3 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:3303 Error=null
+[2025-09-01 16:15:53 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 16:15:53 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 16:15:53 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:52623)
+[2025-09-01 16:15:53 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 16:16:12 WRN] Failed to determine the https port for redirect.
+[2025-09-01 16:16:12 INF] [TOKEN REQUEST] NIT: 900123456, Serial: MED1234567, Valor: 50000, Clase: ELECTRICIDAD
+[2025-09-01 16:16:12 INF] Solicitud de generación de token recibida: {"Nit":"900123456","Proyecto":"PROY001","Funcionario":"FUNC123","Serial":"MED1234567","Clase":"ELECTRICIDAD","SubClase":"PREPAGO","Valor":"50000","Descripcion":"Recarga de prueba","$type":"GenerateTokenRequest"}
+[2025-09-01 16:16:12 INF] PIN generado: 4567
+[2025-09-01 16:16:12 INF] Caja/HSM: Caja Desconocida, IP: N/A, Puerto: 190.1.0.13
+[2025-09-01 16:16:12 INF] [TOKEN SUCCESS] PIN: 4567, Caja: , ID: 0
+[2025-09-01 16:44:28 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 16:44:28 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 16:44:28 INF] Conectado 190.1.0.13:5100 en 9ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:54219)
+[2025-09-01 16:44:28 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 16:44:41 WRN] Failed to determine the https port for redirect.
+[2025-09-01 16:44:42 INF] [TOKEN REQUEST] NIT: 900123456, Serial: MED1234567, Valor: 50000, Clase: ELECTRICIDAD
+[2025-09-01 16:44:42 INF] TCP >> 131.0.136.90:5100 bytes=62 timeout=8000ms
+[2025-09-01 16:44:42 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 16:44:42 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 16:44:42 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-09-01 16:44:42 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-01 16:44:42 INF] Conectado 131.0.136.90:5100 en 28ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:54225)
+[2025-09-01 16:44:42 INF] Conectado 131.0.136.90:5100 en 17ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:54226)
+[2025-09-01 16:44:42 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 16:44:42 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 16:44:42 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:54225 Error=null
+[2025-09-01 16:44:42 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:54226 Error=null
+[2025-09-01 16:44:42 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=379ms
+[2025-09-01 16:44:42 INF] Transacción f58edce2-54de-4aff-ae7d-505f93adbfc6 publicada en Kafka Topic transacciones-hsm Partition [0]
+[2025-09-01 16:44:42 ERR] Error comunicación HSM: Sin respuesta
+[2025-09-01 16:44:42 ERR] [TOKEN ERROR] Código: -1, Mensaje: Sin respuesta
+[2025-09-01 16:45:39 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 16:45:39 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 16:45:39 INF] Conectado 190.1.0.13:5100 en 170ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:52076)
+[2025-09-01 16:45:40 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 16:46:08 WRN] Failed to determine the https port for redirect.
+[2025-09-01 16:46:08 INF] [TOKEN REQUEST] NIT: 900123456, Serial: MED1234567, Valor: 50000, Clase: ELECTRICIDAD
+[2025-09-01 16:46:34 INF] TCP >> 131.0.136.90:5100 bytes=62 timeout=8000ms
+[2025-09-01 16:46:34 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 16:46:34 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 16:46:34 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-09-01 16:46:34 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-01 16:46:34 INF] Conectado 131.0.136.90:5100 en 55ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:40357)
+[2025-09-01 16:46:34 INF] Conectado 131.0.136.90:5100 en 51ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:40357)
+[2025-09-01 16:46:34 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 16:46:34 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 16:46:34 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:40357 Error=null
+[2025-09-01 16:46:34 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:40357 Error=null
+[2025-09-01 16:46:34 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=334ms
+[2025-09-01 16:46:34 INF] Transacción 04207390-1aee-48d8-a1a8-e8f3db185962 publicada en Kafka Topic transacciones-hsm Partition [0]
+[2025-09-01 16:46:35 ERR] Error comunicación HSM: Sin respuesta
+[2025-09-01 16:46:39 ERR] [TOKEN ERROR] Código: -1, Mensaje: Sin respuesta
+[2025-09-01 16:48:49 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 16:48:49 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 16:48:49 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:52242)
+[2025-09-01 16:48:49 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 16:48:58 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-01 16:48:58 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-01 16:48:58 INF] Conectado 190.1.0.13:5100 en 44ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:52257)
+[2025-09-01 16:48:58 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-01 16:49:19 WRN] Failed to determine the https port for redirect.
+[2025-09-01 16:49:56 INF] TCP >> 131.0.136.90:5100 bytes=62 timeout=8000ms
+[2025-09-01 16:49:56 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 16:49:56 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-01 16:49:56 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-09-01 16:49:56 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-01 16:49:56 INF] Conectado 131.0.136.90:5100 en 20ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:43209)
+[2025-09-01 16:49:56 INF] Conectado 131.0.136.90:5100 en 17ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:43209)
+[2025-09-01 16:49:56 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 16:49:56 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-01 16:49:56 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:43209 Error=null
+[2025-09-01 16:49:56 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:43209 Error=null
+[2025-09-01 16:49:56 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=284ms
+[2025-09-01 16:49:56 INF] Transacción 356fdc2e-ba3f-4875-8808-bda68b638f7f publicada en Kafka Topic transacciones-hsm Partition [0]
+[2025-09-01 16:50:12 ERR] Error comunicación HSM: Sin respuesta

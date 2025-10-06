@@ -1,0 +1,67 @@
+[2025-09-09 08:32:05 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-09 08:32:05 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-09 08:32:06 INF] Conectado 190.1.0.13:5100 en 13ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:40342)
+[2025-09-09 08:32:06 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-09 09:49:14 WRN] Failed to determine the https port for redirect.
+[2025-09-09 09:49:14 INF] Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~PSTS40001~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-09 09:50:57 INF] Solicitud 0e5fecd9-8e92-4663-b4f8-7c2d925e2233 publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-09-09 09:50:57 INF] Respuesta HSM: TOKEN=01479410492139788124
+[2025-09-09 09:50:57 INF] Respuesta 0e5fecd9-8e92-4663-b4f8-7c2d925e2233 publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-09-09 13:16:39 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-09 13:16:39 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-09 13:16:39 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:38711)
+[2025-09-09 13:16:39 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-09 13:40:01 WRN] Failed to determine the https port for redirect.
+[2025-09-09 13:40:02 INF] Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~PSTS40001~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-09 13:40:02 INF] Solicitud e73d6788-48fe-4a40-88c6-20ebb0add751 publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-09-09 13:40:02 INF] Respuesta HSM: TOKEN=33383255533392024336
+[2025-09-09 13:40:02 INF] Respuesta e73d6788-48fe-4a40-88c6-20ebb0add751 publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-09-09 14:45:35 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-09 14:45:35 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-09 14:45:35 INF] Conectado 190.1.0.13:5100 en 15ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:53616)
+[2025-09-09 14:45:35 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-09 14:55:17 WRN] Failed to determine the https port for redirect.
+[2025-09-09 14:55:17 INF] Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P12345678901~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-09 14:55:17 INF] Solicitud 03fc3a0f-6da1-46a6-a836-9f7698eaf4af (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-09-09 14:55:17 INF] Respuesta HSM: TOKEN=57365677379227259245
+[2025-09-09 14:55:17 INF] Respuesta 03fc3a0f-6da1-46a6-a836-9f7698eaf4af publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-09-09 15:07:45 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-09 15:07:45 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-09 15:07:45 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:53566)
+[2025-09-09 15:07:45 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-09 15:08:12 WRN] Failed to determine the https port for redirect.
+[2025-09-09 15:08:13 INF] Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P12345678901~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-09 15:08:13 INF] Solicitud 9e658f1a-6ac9-401f-a810-fdd9c2634c58 (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-09-09 15:08:13 INF] Respuesta HSM: TOKEN=92960655448833559528
+[2025-09-09 15:08:13 INF] Respuesta 9e658f1a-6ac9-401f-a810-fdd9c2634c58 publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-09-09 15:08:14 INF] Contador Global=0 Hsm=0 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-09-09 15:09:02 INF] Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P12345678901~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-09 15:09:02 INF] Solicitud e4446348-4aa0-4a7b-863b-5a84642d6eeb (Counter=2) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-09-09 15:09:02 INF] Respuesta HSM: TOKEN=31405733596273973780
+[2025-09-09 15:09:02 INF] Respuesta e4446348-4aa0-4a7b-863b-5a84642d6eeb publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-09-09 15:09:02 INF] Contador Global=0 Hsm=0 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-09-09 15:09:19 INF] Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P12345678901~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-09 15:09:19 INF] Solicitud 747fd868-e424-4345-a6da-cc410c21c41a (Counter=3) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-09-09 15:09:19 INF] Respuesta HSM: TOKEN=50536182525025163748
+[2025-09-09 15:09:19 INF] Respuesta 747fd868-e424-4345-a6da-cc410c21c41a publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-09-09 15:09:19 INF] Contador Global=0 Hsm=0 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-09-09 15:54:57 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-09 15:54:57 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-09 15:54:57 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:30388)
+[2025-09-09 15:54:57 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-09 15:56:07 WRN] Failed to determine the https port for redirect.
+[2025-09-09 15:56:07 INF] Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P12345678901~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-09 15:56:07 INF] Solicitud f7455867-203d-49dc-8574-e77f6c8ab2f8 (Counter=1) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-09-09 15:56:07 INF] Respuesta HSM: TOKEN=25585078859843025865
+[2025-09-09 15:56:07 INF] Respuesta f7455867-203d-49dc-8574-e77f6c8ab2f8 publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-09-09 15:56:07 INF] Contador Global=0 Hsm=0 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-09-09 15:56:28 INF] Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P12345678901~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-09 15:56:28 INF] Solicitud c6d224c8-f997-4d07-b508-0df483eecf27 (Counter=2) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-09-09 15:56:28 INF] Respuesta HSM: TOKEN=75631686422363746023
+[2025-09-09 15:56:28 INF] Respuesta c6d224c8-f997-4d07-b508-0df483eecf27 publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-09-09 15:56:28 INF] Contador Global=0 Hsm=0 publicado en Kafka Topic TransactionCount Partition [0]
+[2025-09-09 15:57:12 INF] Enviando trama al HSM 190.1.3.36:5100 → SM?VMN11~P12345678912~N1~N7~N1~N1~H00~HFF9803~33C7
+[2025-09-09 15:57:12 INF] Solicitud 8040454a-31c0-4e4c-8a2a-8e328cf05879 (Counter=3) publicada en Kafka Topic TransactionsHsmRequest Partition [0]
+[2025-09-09 15:57:12 INF] Respuesta HSM: TOKEN=72074666974864563116
+[2025-09-09 15:57:12 INF] Respuesta 8040454a-31c0-4e4c-8a2a-8e328cf05879 publicada en Kafka Topic TransactionsHsmResponse Partition [0]
+[2025-09-09 15:57:12 INF] Contador Global=0 Hsm=0 publicado en Kafka Topic TransactionCount Partition [0]

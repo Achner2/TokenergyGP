@@ -1,0 +1,495 @@
+[2025-09-02 10:25:13 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 10:25:13 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 10:25:13 INF] Conectado 190.1.0.13:5100 en 19ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:6501)
+[2025-09-02 10:25:13 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 10:33:07 WRN] Failed to determine the https port for redirect.
+[2025-09-02 11:20:43 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 11:20:43 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 11:20:43 INF] Conectado 190.1.0.13:5100 en 34ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:42367)
+[2025-09-02 11:20:43 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 11:21:21 WRN] Failed to determine the https port for redirect.
+[2025-09-02 11:22:47 INF] TCP >> 131.0.136.90:5100 bytes=71 timeout=8000ms
+[2025-09-02 11:22:47 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-02 11:22:47 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-02 11:22:47 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-09-02 11:22:47 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-02 11:22:47 INF] Conectado 131.0.136.90:5100 en 17ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:15156)
+[2025-09-02 11:22:47 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-02 11:22:47 INF] Conectado 131.0.136.90:5100 en 17ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:15157)
+[2025-09-02 11:22:47 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:15156 Error=null
+[2025-09-02 11:22:47 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-02 11:22:47 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:15157 Error=null
+[2025-09-02 11:22:47 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=276ms
+[2025-09-02 11:22:47 INF] Transacción 624c3f75-ce6e-4af3-80ba-73b06d45cb4a publicada en Kafka Topic transacciones-hsm Partition [0]
+[2025-09-02 11:22:47 ERR] Error comunicación HSM: Sin respuesta
+[2025-09-02 13:16:00 INF] TCP >> 131.0.136.90:5100 bytes=69 timeout=8000ms
+[2025-09-02 13:16:00 INF] [POOL "Disconnected"] 131.0.136.90:5100
+[2025-09-02 13:16:00 INF] [TCP DISCONNECTED] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-02 13:16:01 ERR] TCP error hacia 131.0.136.90:5100
+System.IO.IOException: Unable to write data to the transport connection: Se ha anulado una conexión establecida por el software en su equipo host...
+ ---> System.Net.Sockets.SocketException (10053): Se ha anulado una conexión establecida por el software en su equipo host..
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.CreateException(SocketError error, Boolean forAsyncThrow)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.SendAsyncForNetworkStream(Socket socket, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.SendAsyncForNetworkStream(ReadOnlyMemory`1 buffer, SocketFlags socketFlags, CancellationToken cancellationToken)
+   at System.Net.Sockets.NetworkStream.WriteAsync(ReadOnlyMemory`1 buffer, CancellationToken cancellationToken)
+   at TokenergyEpmApi.Services.Domain.CommsService.<>c__DisplayClass8_1.<<SendAsync>b__0>d.MoveNext()
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.CommsService.<>c__DisplayClass8_1.<SendAsync>b__0(NetworkStream stream, CancellationToken ctoken)
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct)
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendTransactionAndPublishAsync(String payload, CancellationToken ct)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendTransactionAndPublishAsync(String payload, CancellationToken ct)
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct)
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)
+   at System.Linq.Expressions.Interpreter.MethodInfoCallInstruction.Run(InterpretedFrame frame)
+   at System.Linq.Expressions.Interpreter.Interpreter.Run(InterpretedFrame frame)
+   at System.Linq.Expressions.Interpreter.LightLambda.Run(Object[] arguments)
+   at System.Dynamic.Utils.DelegateHelpers.FuncThunk2[T1,T2,TReturn](Func`2 handler, T1 t1, T2 t2)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeAsync()
+   at Microsoft.AspNetCore.Mvc.Routing.ControllerRequestDelegateFactory.<>c__DisplayClass12_0.<CreateRequestDelegate>b__0(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.<>c__DisplayClass8_0`1.<ReflectionFallback>b__0(T middleware, HttpContext context, IServiceProvider serviceProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HostFiltering.HostFilteringMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1.ExecutionContextCallback(Object s)
+   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1.MoveNext(Thread threadPoolThread)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1.ExecuteFromThreadPool(Thread threadPoolThread)
+   at System.Threading.ThreadPoolWorkQueue.Dispatch()
+   at System.Threading.PortableThreadPool.WorkerThread.WorkerThreadStart()
+--- End of stack trace from previous location ---
+
+   --- End of inner exception stack trace ---
+   at TokenergyEpmApi.Services.Domain.CommsService.<>c__DisplayClass8_1.<<SendAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at TokenergyEpmApi.Utils.TcpConnector.WithStreamAsync(Nullable`1 timeoutMs, Func`3 work, CancellationToken ct)
+   at TokenergyEpmApi.Services.Infrastructure.TcpConnectionPool.WithStreamAsync(String host, Int32 port, Nullable`1 timeoutMs, Func`3 work, CancellationToken ct)
+   at TokenergyEpmApi.Services.Domain.CommsService.SendAsync(String host, Int32 port, Byte[] payload, Nullable`1 timeoutMs, CancellationToken ct)
+[2025-09-02 13:16:01 INF] Transacción ef83a749-e3e0-4acd-ab57-1d1a60c64e44 publicada en Kafka Topic transacciones-hsm Partition [0]
+[2025-09-02 13:41:40 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 13:41:40 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 13:41:40 INF] Conectado 190.1.0.13:5100 en 11ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:63583)
+[2025-09-02 13:41:40 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 13:42:42 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 13:42:42 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 13:42:42 INF] Conectado 190.1.0.13:5100 en 12ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:22139)
+[2025-09-02 13:42:42 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 13:43:49 WRN] Failed to determine the https port for redirect.
+[2025-09-02 13:44:51 INF] Procesando solicitud de token - Serial: 04245044369, Clase: 0, SubClase: 0, Valor: 50000, Usuario: System, IP: ::1
+[2025-09-02 13:44:51 INF] Iniciando generación de token - Serial: 04245044369, Clase: 0, SubClase: 0, Valor: 50000
+[2025-09-02 13:44:51 INF] Serial procesado - Entrada: 04245044369 → MeterPAN: 600727042450443693
+[2025-09-02 13:44:51 INF] TID generado: 17182904 (Hex: 10630B8)
+[2025-09-02 13:44:51 INF] Mensaje STS construido: TCN11~P600727042450443693~13D6
+[2025-09-02 13:44:51 INF] TCP >> 131.0.136.90:5100 bytes=30 timeout=8000ms
+[2025-09-02 13:44:51 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-02 13:44:51 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-02 13:44:51 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-09-02 13:44:51 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-02 13:44:51 INF] Conectado 131.0.136.90:5100 en 17ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:38021)
+[2025-09-02 13:44:51 INF] Conectado 131.0.136.90:5100 en 28ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:38020)
+[2025-09-02 13:44:51 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-02 13:44:51 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-02 13:44:51 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:38021 Error=null
+[2025-09-02 13:44:51 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:38020 Error=null
+[2025-09-02 13:44:52 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=324ms
+[2025-09-02 13:44:52 INF] Transacción dc6a1209-ca63-4c12-9ec7-dfd888fa2651 publicada en Kafka Topic transacciones-hsm Partition [0]
+[2025-09-02 13:44:52 ERR] Error comunicación HSM: Sin respuesta
+[2025-09-02 13:44:52 WRN] Error generando token - Serial: 04245044369, Código: 13, Mensaje: Sin respuesta
+[2025-09-02 13:51:45 ERR] An unhandled exception has occurred while executing the request.
+System.NotSupportedException: JsonTypeInfo metadata for type 'TokenergyEpmApi.Controllers.ValidateMeterResponse' was not provided by TypeInfoResolver of type '[TokenergyEpmApi.Utils.AppJsonContext]'. If using source generation, ensure that all root types passed to the serializer have been annotated with 'JsonSerializableAttribute', along with any types that might be serialized polymorphically.
+   at System.Text.Json.ThrowHelper.ThrowNotSupportedException_NoMetadataForType(Type type, IJsonTypeInfoResolver resolver)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfo(Type type)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter.WriteResponseBodyAsync(OutputFormatterWriteContext context, Encoding selectedEncoding)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-09-02 13:52:37 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 13:52:37 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 13:52:37 INF] Conectado 190.1.0.13:5100 en 10ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:5046)
+[2025-09-02 13:52:37 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 13:52:47 WRN] Failed to determine the https port for redirect.
+[2025-09-02 14:11:41 INF] Procesando solicitud de token - Serial: 14412421563, Clase: 0, SubClase: 0, Valor: 5000, Usuario: System, IP: ::1
+[2025-09-02 14:11:41 INF] Iniciando generación de token - Serial: 14412421563, Clase: 0, SubClase: 0, Valor: 5000
+[2025-09-02 14:11:41 INF] Serial procesado - Entrada: 14412421563 → MeterPAN: 600727144124215638
+[2025-09-02 14:11:41 INF] TID generado: 17182931 (Hex: 10630D3)
+[2025-09-02 14:11:41 INF] Mensaje STS construido: TCN11~P600727144124215638~EF6D
+[2025-09-02 14:11:41 INF] TCP >> 131.0.136.90:5100 bytes=30 timeout=8000ms
+[2025-09-02 14:11:41 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-02 14:11:41 INF] [POOL "Connecting"] 131.0.136.90:5100
+[2025-09-02 14:11:41 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=1 Remote=null Local=null:null Error=null
+[2025-09-02 14:11:41 INF] [TCP CONNECTING] 131.0.136.90:5100 Attempt=2 Remote=null Local=null:null Error=null
+[2025-09-02 14:11:41 INF] Conectado 131.0.136.90:5100 en 15ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:4143)
+[2025-09-02 14:11:41 INF] Conectado 131.0.136.90:5100 en 14ms (remoteIp=::ffff:131.0.136.90 local=::ffff:190.1.3.36:4144)
+[2025-09-02 14:11:41 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-02 14:11:41 INF] [POOL "Connected"] 131.0.136.90:5100
+[2025-09-02 14:11:41 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:4143 Error=null
+[2025-09-02 14:11:41 INF] [TCP CONNECTED] 131.0.136.90:5100 Attempt=2 Remote=::ffff:131.0.136.90 Local=::ffff:190.1.3.36:4144 Error=null
+[2025-09-02 14:11:41 INF] TCP << 131.0.136.90:5100 ok=false bytes=0 cycles=0 elapsed=266ms
+[2025-09-02 14:11:41 INF] Transacción 26d7dc37-94f4-4f18-80e3-3378ba04efaa publicada en Kafka Topic transacciones-hsm Partition [0]
+[2025-09-02 14:11:41 ERR] Error comunicación HSM: Sin respuesta
+[2025-09-02 14:11:41 WRN] Error generando token - Serial: 14412421563, Código: 13, Mensaje: Sin respuesta
+[2025-09-02 15:04:18 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 15:04:18 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 15:04:18 INF] Conectado 190.1.0.13:5100 en 6ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:28666)
+[2025-09-02 15:04:18 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 15:19:44 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 15:19:44 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 15:19:44 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:51218)
+[2025-09-02 15:19:44 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 15:20:03 WRN] Failed to determine the https port for redirect.
+[2025-09-02 15:20:03 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 15:20:03 ERR] An unhandled exception has occurred while executing the request.
+System.PlatformNotSupportedException: Dynamic code generation is not supported on this platform.
+   at System.Reflection.Emit.AssemblyBuilder.ThrowDynamicCodeNotSupported()
+   at System.Reflection.Emit.AssemblyBuilder.EnsureDynamicCodeSupported()
+   at System.Reflection.Emit.DynamicMethod.Init(String name, MethodAttributes attributes, CallingConventions callingConvention, Type returnType, Type[] signature, Type owner, Module m, Boolean skipVisibility, Boolean transparentMethod)
+   at System.Reflection.Emit.DynamicMethod..ctor(String name, Type returnType, Type[] parameterTypes, Type owner, Boolean skipVisibility)
+   at Dapper.SqlMapper.CreateParamInfoGenerator(Identity identity, Boolean checkForDuplicates, Boolean removeUnused, IList`1 literals) in /_/Dapper/SqlMapper.cs:line 2568
+   at Dapper.SqlMapper.GetCacheInfo(Identity identity, Object exampleParameters, Boolean addToCache) in /_/Dapper/SqlMapper.cs:line 1877
+   at Dapper.SqlMapper.QueryRowAsync[T](IDbConnection cnn, Row row, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 481
+   at TokenergyEpmApi.Services.Infrastructure.MeterParamRepository.GetBySerialAsync(String serial, String nit, String proyecto) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Models\Repository\MeterParamRepository.cs:line 45
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 28
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Controllers\TokenController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-09-02 15:22:00 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 15:22:00 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 15:22:00 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:1251)
+[2025-09-02 15:22:00 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 15:22:32 WRN] Failed to determine the https port for redirect.
+[2025-09-02 15:22:32 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 15:22:32 ERR] An unhandled exception has occurred while executing the request.
+System.PlatformNotSupportedException: Dynamic code generation is not supported on this platform.
+   at System.Reflection.Emit.AssemblyBuilder.ThrowDynamicCodeNotSupported()
+   at System.Reflection.Emit.AssemblyBuilder.EnsureDynamicCodeSupported()
+   at System.Reflection.Emit.DynamicMethod.Init(String name, MethodAttributes attributes, CallingConventions callingConvention, Type returnType, Type[] signature, Type owner, Module m, Boolean skipVisibility, Boolean transparentMethod)
+   at System.Reflection.Emit.DynamicMethod..ctor(String name, Type returnType, Type[] parameterTypes, Type owner, Boolean skipVisibility)
+   at Dapper.SqlMapper.CreateParamInfoGenerator(Identity identity, Boolean checkForDuplicates, Boolean removeUnused, IList`1 literals) in /_/Dapper/SqlMapper.cs:line 2568
+   at Dapper.SqlMapper.GetCacheInfo(Identity identity, Object exampleParameters, Boolean addToCache) in /_/Dapper/SqlMapper.cs:line 1877
+   at Dapper.SqlMapper.QueryRowAsync[T](IDbConnection cnn, Row row, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 481
+   at TokenergyEpmApi.Services.Infrastructure.MeterParamRepository.GetBySerialAsync(String serial, String nit, String proyecto) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Models\Repository\MeterParamRepository.cs:line 45
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 28
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Controllers\TokenController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-09-02 15:33:40 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 15:33:40 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 15:33:40 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:8883)
+[2025-09-02 15:33:40 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 15:34:02 WRN] Failed to determine the https port for redirect.
+[2025-09-02 15:34:02 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 15:34:02 ERR] An unhandled exception has occurred while executing the request.
+System.PlatformNotSupportedException: Dynamic code generation is not supported on this platform.
+   at System.Reflection.Emit.AssemblyBuilder.ThrowDynamicCodeNotSupported()
+   at System.Reflection.Emit.AssemblyBuilder.EnsureDynamicCodeSupported()
+   at System.Reflection.Emit.DynamicMethod.Init(String name, MethodAttributes attributes, CallingConventions callingConvention, Type returnType, Type[] signature, Type owner, Module m, Boolean skipVisibility, Boolean transparentMethod)
+   at System.Reflection.Emit.DynamicMethod..ctor(String name, Type returnType, Type[] parameterTypes, Type owner, Boolean skipVisibility)
+   at Dapper.SqlMapper.CreateParamInfoGenerator(Identity identity, Boolean checkForDuplicates, Boolean removeUnused, IList`1 literals) in /_/Dapper/SqlMapper.cs:line 2568
+   at Dapper.SqlMapper.GetCacheInfo(Identity identity, Object exampleParameters, Boolean addToCache) in /_/Dapper/SqlMapper.cs:line 1877
+   at Dapper.SqlMapper.QueryRowAsync[T](IDbConnection cnn, Row row, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 481
+   at TokenergyEpmApi.Services.Infrastructure.MeterParamRepository.GetBySerialAsync(String serial, String nit, String proyecto) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Models\Repository\MeterParamRepository.cs:line 45
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 29
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Controllers\TokenController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-09-02 15:38:51 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 15:38:51 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 15:38:51 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:14807)
+[2025-09-02 15:38:51 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 15:39:07 WRN] Failed to determine the https port for redirect.
+[2025-09-02 15:39:07 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 15:39:07 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: No se ha inicializado la propiedad ConnectionString.
+   at Microsoft.Data.SqlClient.SqlConnection.PermissionDemand()
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.PermissionDemand(DbConnection outerConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at TokenergyEpmApi.Services.Infrastructure.MeterParamRepository.GetBySerialAsync(String serial, String nit, String proyecto) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Models\Repository\MeterParamRepository.cs:line 24
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 29
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Controllers\TokenController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-09-02 15:39:56 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 15:39:56 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 15:39:56 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:55511)
+[2025-09-02 15:39:56 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 15:40:07 WRN] Failed to determine the https port for redirect.
+[2025-09-02 15:40:07 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 15:40:07 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: No se ha inicializado la propiedad ConnectionString.
+   at Microsoft.Data.SqlClient.SqlConnection.PermissionDemand()
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.PermissionDemand(DbConnection outerConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at TokenergyEpmApi.Services.Infrastructure.MeterParamRepository.GetBySerialAsync(String serial, String nit, String proyecto) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Models\Repository\MeterParamRepository.cs:line 24
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 29
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Controllers\TokenController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-09-02 15:42:22 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 15:42:22 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 15:42:22 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:46686)
+[2025-09-02 15:42:22 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 15:42:35 WRN] Failed to determine the https port for redirect.
+[2025-09-02 15:42:35 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 15:42:35 WRN] No se encontraron parámetros para el medidor 14412421563
+[2025-09-02 15:51:45 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 15:51:45 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 15:51:45 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:17700)
+[2025-09-02 15:51:45 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 15:52:06 WRN] Failed to determine the https port for redirect.
+[2025-09-02 15:52:06 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 15:52:07 WRN] No se encontraron parámetros para el medidor 14412421563
+[2025-09-02 15:53:17 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 15:53:17 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 15:53:17 INF] Conectado 190.1.0.13:5100 en 45ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:31685)
+[2025-09-02 15:53:17 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 15:53:30 WRN] Failed to determine the https port for redirect.
+[2025-09-02 15:53:30 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 15:53:31 WRN] No se encontraron parámetros para el medidor 14412421563
+[2025-09-02 15:54:58 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 15:54:58 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 15:54:58 INF] Conectado 190.1.0.13:5100 en 57ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:33681)
+[2025-09-02 15:54:58 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 15:55:13 WRN] Failed to determine the https port for redirect.
+[2025-09-02 15:55:14 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 15:55:46 WRN] No se encontraron parámetros para el medidor 14412421563
+[2025-09-02 15:57:27 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 15:57:27 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 15:57:27 INF] Conectado 190.1.0.13:5100 en 5ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:25594)
+[2025-09-02 15:57:27 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 15:57:38 WRN] Failed to determine the https port for redirect.
+[2025-09-02 15:57:38 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 15:57:39 INF] Parámetros STS encontrados para Serial 14412421563: {"Serial":"14412421563","MeterPAN":null,"MeterPANVerSts":null,"KRN":"01","KT":null,"KEN":"255","BaseDate":"0001-01-01T00:00:00.0000000","SGC":"600480","EA":"07","TCT":"2","TI":"01","DKGA":"02","VUDK":null,"$type":"MeterParamsDto"}
+[2025-09-02 16:05:14 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 16:05:14 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 16:05:14 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:43652)
+[2025-09-02 16:05:14 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 16:05:35 WRN] Failed to determine the https port for redirect.
+[2025-09-02 16:05:36 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 16:05:36 WRN] No se encontraron parámetros para el medidor 14412421563
+[2025-09-02 16:05:59 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 16:05:59 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 16:05:59 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:58919)
+[2025-09-02 16:05:59 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 16:06:09 WRN] Failed to determine the https port for redirect.
+[2025-09-02 16:06:10 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 16:06:10 INF] Parámetros STS encontrados para Serial 14412421563: {"Serial":"14412421563","MeterPAN":null,"MeterPANVerSts":null,"KRN":"01","KT":null,"KEN":"255","BaseDate":"0001-01-01T00:00:00.0000000","SGC":"600480","EA":"07","TCT":"2","TI":"01","DKGA":"02","VUDK":null,"$type":"MeterParamsDto"}
+[2025-09-02 16:12:31 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 16:12:31 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 16:12:31 INF] Conectado 190.1.0.13:5100 en 13ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:46679)
+[2025-09-02 16:12:31 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 16:12:45 WRN] Failed to determine the https port for redirect.
+[2025-09-02 16:12:45 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 16:12:48 WRN] No se encontraron parámetros para el medidor 14412421563
+[2025-09-02 16:14:36 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 16:14:36 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 16:14:36 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:44105)
+[2025-09-02 16:14:36 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 16:14:45 WRN] Failed to determine the https port for redirect.
+[2025-09-02 16:14:46 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 16:14:46 WRN] No se encontraron parámetros para el medidor 14412421563
+[2025-09-02 16:15:16 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 16:15:16 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 16:15:16 INF] Conectado 190.1.0.13:5100 en 34ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:7582)
+[2025-09-02 16:15:16 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 16:15:28 WRN] Failed to determine the https port for redirect.
+[2025-09-02 16:15:29 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 16:16:10 WRN] No se encontraron parámetros para el medidor 14412421563
+[2025-09-02 16:18:55 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 16:18:55 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 16:18:55 INF] Conectado 190.1.0.13:5100 en 29ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:14782)
+[2025-09-02 16:18:55 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 16:19:06 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 16:19:06 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 16:19:06 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:14802)
+[2025-09-02 16:19:06 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 16:19:15 WRN] Failed to determine the https port for redirect.
+[2025-09-02 16:19:15 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 16:19:16 INF] Parámetros STS encontrados para Serial 14412421563: {"Serial":"14412421563","MeterPAN":null,"MeterPANVerSts":null,"KRN":"01","KT":null,"KEN":"255","BaseDate":"0001-01-01T00:00:00.0000000","SGC":"600480","EA":"07","TCT":"2","TI":"01","DKGA":"02","VUDK":null,"$type":"MeterParamsDto"}
+[2025-09-02 16:57:19 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 16:57:19 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 16:57:19 INF] Conectado 190.1.0.13:5100 en 33ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:52264)
+[2025-09-02 16:57:19 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 16:57:34 WRN] Failed to determine the https port for redirect.
+[2025-09-02 16:57:35 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 16:57:35 ERR] An unhandled exception has occurred while executing the request.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'Nit'.
+Invalid column name 'Proyecto'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteReaderAsync>b__201_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at TokenergyEpmApi.Services.Infrastructure.MeterParamRepository.GetBySerialAsync(String serial, String nit, String proyecto) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Models\Repository\MeterParamRepository.cs:line 50
+   at TokenergyEpmApi.Services.Infrastructure.MeterParamRepository.GetBySerialAsync(String serial, String nit, String proyecto) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Models\Repository\MeterParamRepository.cs:line 53
+   at TokenergyEpmApi.Services.Infrastructure.MeterParamRepository.GetBySerialAsync(String serial, String nit, String proyecto) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Models\Repository\MeterParamRepository.cs:line 53
+   at TokenergyEpmApi.Services.Domain.TokenService.GenerateAsync(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\TokenService.cs:line 29
+   at TokenergyEpmApi.Controllers.TokenController.Generate(GenerateTokenRequest req, CancellationToken ct) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Controllers\TokenController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+ClientConnectionId:8dd35a95-7f80-4d4e-b46d-d85cad2ee8a7
+Error Number:207,State:1,Class:16
+[2025-09-02 17:00:08 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 17:00:08 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 17:00:08 INF] Conectado 190.1.0.13:5100 en 7ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:38050)
+[2025-09-02 17:00:08 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 17:00:22 WRN] Failed to determine the https port for redirect.
+[2025-09-02 17:00:22 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 17:00:23 WRN] No se encontraron parámetros para el medidor 14412421563
+[2025-09-02 17:00:37 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-02 17:00:37 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-02 17:00:37 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:38060)
+[2025-09-02 17:00:37 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-02 17:00:43 WRN] Failed to determine the https port for redirect.
+[2025-09-02 17:00:43 INF] Iniciando generación de token para Serial: 14412421563
+[2025-09-02 17:00:43 INF] Parámetros STS encontrados para Serial 14412421563: {"Serial":"14412421563","MeterPAN":null,"MeterPANVerSts":null,"KRN":"01","KT":null,"KEN":"255","BaseDate":"0001-01-01T00:00:00.0000000","SGC":"600480","EA":"07","TCT":"2","TI":"01","DKGA":"02","VUDK":null,"$type":"MeterParamsDto"}

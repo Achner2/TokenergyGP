@@ -1,0 +1,40 @@
+﻿namespace TokenergyEpmApi.Models.Dto
+{
+    public record RegistraSolicitudRequest
+    (
+        int IdHsm,
+        int IdHsmReg,
+        int IdTransaccionSP,
+        string NitEmpresa,
+        string Proyecto,
+        string Funcionario,
+        string Medidor,
+        string MeterPan,
+        string Class,
+        string SubClass,
+        string Valor,
+        string Tid,
+        string Descripcion,
+        string? Solicitud,
+        string? Estandar,
+        string? Sgc,
+        string AnoBase,
+        string Ti,
+        int Ktc,
+        int Krn,
+        int Ken,
+        string? EstandarNew,
+        string? SgcNew,
+        string AnoBaseNew,
+        string? TiNew,
+        int? KtcNew,
+        int? KrnNew,
+        int? KenNew,
+        string? CodRespHsm,
+        string? Respuesta,
+        string? Pin,
+        DateTime? FechaSolicitud,
+        DateTime? FechaRespuesta,
+        int Incrementar
+    );
+}

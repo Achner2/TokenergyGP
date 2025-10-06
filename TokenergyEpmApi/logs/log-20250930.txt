@@ -1,0 +1,5 @@
+[2025-09-30 13:57:13 INF] TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-09-30 13:57:21 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-30 13:57:21 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-30 13:57:21 INF] Conectado 190.1.0.13:5100 en 18ms (remoteIp=::ffff:190.1.0.13 local=::ffff:172.16.16.101:24174)
+[2025-09-30 13:57:21 INF] [POOL "Connected"] 190.1.0.13:5100

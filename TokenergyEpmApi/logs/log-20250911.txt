@@ -1,0 +1,83 @@
+[2025-09-11 10:06:32 INF] 🚀 TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-09-11 10:06:40 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-11 10:06:40 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-11 10:06:40 INF] Conectado 190.1.0.13:5100 en 8ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:6339)
+[2025-09-11 10:06:40 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-11 11:04:40 INF] 🚀 TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-09-11 11:04:40 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-11 11:04:40 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-11 11:04:40 INF] Conectado 190.1.0.13:5100 en 12ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:52149)
+[2025-09-11 11:04:40 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-11 11:04:41 INF] Guardadas 10 cajas en Redis
+[2025-09-11 11:13:01 INF] Guardadas 10 cajas en Redis
+[2025-09-11 11:21:21 INF] Guardadas 10 cajas en Redis
+[2025-09-11 11:29:43 INF] Guardadas 10 cajas en Redis
+[2025-09-11 11:38:39 ERR] Error mostrando el monitor de cajas
+Microsoft.Data.SqlClient.SqlException (0x80131904): Error relacionado con la red o específico de la instancia mientras se establecía una conexión con el servidor SQL Server. No se encontró el servidor o éste no estaba accesible. Compruebe que el nombre de la instancia es correcto y que SQL Server está configurado para admitir conexiones remotas. (provider: Proveedor de canalizaciones con nombre, error: 40 - No se pudo abrir una conexión con SQL Server)
+ ---> System.ComponentModel.Win32Exception (53): No se ha encontrado la ruta de acceso de la red.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, TimeoutTimer timeout, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, IDbConnectionPool pool, Func`3 accessTokenCallback)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionPoolGroupProviderInfo poolGroupProviderInfo, IDbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(IDbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at TokenergyEpmApi.Models.Repository.SqlHsmAssignmentRepository.GetStatuses() in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Models\Repository\SqlHsmAssignmentRepository.cs:line 39
+   at TokenergyEpmApi.Services.Domain.BoxMonitorService.UpdateMonitorDisplay() in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\BoxMonitorService.cs:line 57
+   at TokenergyEpmApi.Services.Domain.BoxMonitorService.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\amaru\Documents\EPM\TK-API-NEW\TokenergyEpmApi\TokenergyEpmApi\Services\Domain\BoxMonitorService.cs:line 35
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:53,State:0,Class:20
+[2025-09-11 11:47:00 INF] Guardadas 10 cajas en Redis
+[2025-09-11 11:47:24 INF] 🚀 TokenergyEpmApi iniciado - Redis:2008, Kafka:2004
+[2025-09-11 11:47:24 INF] [POOL "Connecting"] 190.1.0.13:5100
+[2025-09-11 11:47:24 INF] AutoConnect -> 190.1.0.13:5100
+[2025-09-11 11:47:24 INF] Conectado 190.1.0.13:5100 en 10ms (remoteIp=::ffff:190.1.0.13 local=::ffff:190.1.3.36:20136)
+[2025-09-11 11:47:24 INF] [POOL "Connected"] 190.1.0.13:5100
+[2025-09-11 11:47:24 INF] Guardadas 10 cajas en Redis
+[2025-09-11 11:55:44 INF] Guardadas 10 cajas en Redis
+[2025-09-11 12:04:04 INF] Guardadas 10 cajas en Redis
+[2025-09-11 12:12:24 INF] Guardadas 10 cajas en Redis
+[2025-09-11 12:20:45 INF] Guardadas 10 cajas en Redis
+[2025-09-11 12:33:23 INF] Guardadas 10 cajas en Redis
+[2025-09-11 12:41:43 INF] Guardadas 10 cajas en Redis
+[2025-09-11 12:50:03 INF] Guardadas 10 cajas en Redis
+[2025-09-11 12:58:23 INF] Guardadas 10 cajas en Redis
+[2025-09-11 13:06:43 INF] Guardadas 10 cajas en Redis
+[2025-09-11 13:15:03 INF] Guardadas 10 cajas en Redis
+[2025-09-11 13:23:23 INF] Guardadas 10 cajas en Redis
+[2025-09-11 13:31:43 INF] Guardadas 10 cajas en Redis
+[2025-09-11 13:40:03 INF] Guardadas 10 cajas en Redis
+[2025-09-11 13:48:23 INF] Guardadas 10 cajas en Redis
+[2025-09-11 13:56:44 INF] Guardadas 10 cajas en Redis
+[2025-09-11 14:05:04 INF] Guardadas 10 cajas en Redis
+[2025-09-11 14:13:24 INF] Guardadas 10 cajas en Redis
+[2025-09-11 14:21:44 INF] Guardadas 10 cajas en Redis
+[2025-09-11 14:30:04 INF] Guardadas 10 cajas en Redis
+[2025-09-11 14:38:24 INF] Guardadas 10 cajas en Redis
+[2025-09-11 14:46:44 INF] Guardadas 10 cajas en Redis
+[2025-09-11 14:55:04 INF] Guardadas 10 cajas en Redis
+[2025-09-11 15:03:25 INF] Guardadas 10 cajas en Redis
+[2025-09-11 15:11:45 INF] Guardadas 10 cajas en Redis
+[2025-09-11 15:20:05 INF] Guardadas 10 cajas en Redis
+[2025-09-11 15:28:25 INF] Guardadas 10 cajas en Redis
+[2025-09-11 15:36:45 INF] Guardadas 10 cajas en Redis
+[2025-09-11 15:45:05 INF] Guardadas 10 cajas en Redis
+[2025-09-11 15:53:25 INF] Guardadas 10 cajas en Redis
+[2025-09-11 16:01:45 INF] Guardadas 10 cajas en Redis
+[2025-09-11 16:10:06 INF] Guardadas 10 cajas en Redis
+[2025-09-11 16:18:26 INF] Guardadas 10 cajas en Redis
+[2025-09-11 16:26:46 INF] Guardadas 10 cajas en Redis
+[2025-09-11 16:35:06 INF] Guardadas 10 cajas en Redis
+[2025-09-11 17:02:12 INF] Guardadas 10 cajas en Redis
